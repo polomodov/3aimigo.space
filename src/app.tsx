@@ -10,6 +10,7 @@ const labels = {
     hero: 'How does AI change the way we build software, run engineering teams, and design systems? Three hosts compare what works in practice and what still needs testing.',
     show: 'The podcast', latest: 'Latest episodes', archive: 'All episodes', browse: 'Explore the topic map',
     next: 'In preparation', released: 'Episode published', readPrep: 'Read the briefing', hosts: 'The hosts', participants: 'In this episode',
+    watchLive: 'Watch live on YouTube',
     episode: 'Episode', season: 'Season', watch: 'Watch or listen', audio: 'Original recordings in Russian',
     summary: 'Episode summary', longread: 'Read the longread', slides: 'View the slides', sources: 'Sources',
     notes: 'Key takeaways', questions: 'Questions for the discussion', reading: 'Background reading',
@@ -28,6 +29,7 @@ const labels = {
     hero: 'Как AI меняет разработку, работу инженерных команд и архитектуру систем? Три ведущих сравнивают, что уже работает на практике, а что ещё стоит проверить.',
     show: 'О подкасте', latest: 'Последние выпуски', archive: 'Все выпуски', browse: 'Открыть карту тем',
     next: 'Готовим выпуск', released: 'Выпуск опубликован', readPrep: 'К подготовке', hosts: 'Ведущие', participants: 'Участники выпуска',
+    watchLive: 'Эфир на YouTube',
     episode: 'Выпуск', season: 'Сезон', watch: 'Смотреть или слушать', audio: 'Записи на русском языке',
     summary: 'Конспект выпуска', longread: 'Читать лонгрид', slides: 'Открыть слайды', sources: 'Источники',
     notes: 'Главные выводы', questions: 'Вопросы к обсуждению', reading: 'Почитать перед выпуском',
@@ -132,7 +134,10 @@ function Home({ lang }: { lang: Lang }) {
     </section>
     {nextPrep && <section className="section panel feature">
       <div><p className="kicker warm">{t.next}</p><h2>{nextPrep[lang].title}</h2><p>{nextPrep[lang].description}</p></div>
-      <Button href={pathFor(lang, prepRoute(nextPrep))}>{t.readPrep} →</Button>
+      <div className="actions">
+        {nextPrep.youtubeLiveUrl && <Button href={nextPrep.youtubeLiveUrl} primary>{t.watchLive} ↗</Button>}
+        <Button href={pathFor(lang, prepRoute(nextPrep))}>{t.readPrep} →</Button>
+      </div>
     </section>}
     <section className="section">
       <h2>{t.hosts}</h2>
@@ -261,6 +266,7 @@ function PrepPage({ prep, lang }: { prep: Prep; lang: Lang }) {
     <a className="back text-link" href={pathFor(lang, 'prep')}>← {t.prep}</a>
     <Heading kicker={`3 AImigo · ${t.prep}`} title={p.title} lead={p.intro}>
       <p className={'kicker ' + (episode ? 'signal' : 'warm')}>{episode ? t.released : t.next}</p>
+      {!episode && prep.youtubeLiveUrl && <Button href={prep.youtubeLiveUrl} primary>{t.watchLive} ↗</Button>}
     </Heading>
     {episode && <aside className="panel source-note">
       <a className="text-link" href={pathFor(lang, episodeRoute(episode))}>{episodeNumber(episode)} · {episode.title[lang]} →</a>

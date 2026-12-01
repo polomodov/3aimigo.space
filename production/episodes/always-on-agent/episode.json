@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "topic": "always-on-agent",
+  "baseEpisodeHash": null,
+  "basePrepHash": "388bb2fb9ff8b2b4a62c4056373788760d8d2c2b3293e409a8a7c50e6d5f868e",
+  "episode": {
+    "id": "3-aimigo-s1e16-always-on-agent",
+    "slug": "always-on-agent",
+    "season": 1,
+    "number": 16,
+    "date": "",
+    "duration": "",
+    "durationIso": "",
+    "title": {
+      "ru": "Круглосуточный AI-агент. Можно ли поручить ему целую роль?",
+      "en": "The always-on AI agent. Can it take on an entire role?"
+    },
+    "intro": {
+      "en": [],
+      "ru": []
+    },
+    "topics": {
+      "en": [],
+      "ru": []
+    },
+    "media": []
+  },
+  "recordingSource": {
+    "kind": "transcript",
+    "path": ".private/transcripts/always-on-agent.txt"
+  }
+}

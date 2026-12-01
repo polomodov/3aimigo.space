@@ -73,6 +73,10 @@ test('public prep supports native sources and sections without a polomodov depen
   prep.sources = [{ label: { en: 'Primary reference', ru: 'Первоисточник' }, url: { en: 'https://example.org/research', ru: 'https://example.org/research' } }];
   prep.en.sections = [{ title: 'Background', paragraphs: ['Reviewed background.'] }];
   prep.ru.sections = [{ title: 'Контекст', paragraphs: ['Проверенный контекст.'] }];
+  prep.youtubeLiveUrl = 'https://www.youtube.com/@3aimigo/live';
+  await save(file, prep);
+  await assert.rejects(publishPrep(root, { slug }), /exact episode URL/);
+  prep.youtubeLiveUrl = 'https://www.youtube.com/live/abcdefghijk';
   await save(file, prep); await publishPrep(root, { slug });
   await validateContent(root);
   assert.deepEqual(await readJson(join(root, 'content/prep', slug + '.json')), prep);

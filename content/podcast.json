@@ -3146,7 +3146,7 @@
     }
   ],
   "map": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-12-01",
     "clusters": [
       {
         "id": "delivery",
@@ -3517,6 +3517,30 @@
           ]
         },
         "episodeId": "3-aimigo-s1e9-ai-agent-autonomy-boundaries"
+      },
+      {
+        "id": "always-on-agent",
+        "cluster": "autonomy",
+        "kind": "planned",
+        "status": "next",
+        "label": {
+          "ru": [
+            "Круглосуточный",
+            "агент"
+          ],
+          "en": [
+            "Always-on",
+            "agent"
+          ]
+        },
+        "title": {
+          "ru": "Круглосуточный AI-агент. Можно ли поручить ему целую роль?",
+          "en": "The always-on AI agent. Can it take on an entire role?"
+        },
+        "summary": {
+          "ru": "Как понять, что агент сам заметил упущенную возможность, выбрал, за что взяться, и вернулся проверить результат?",
+          "en": "How can we tell whether an agent spotted an opportunity on its own, chose to act on it and came back to see what happened?"
+        }
       },
       {
         "id": "t5",
@@ -3898,6 +3922,11 @@
         "from": "t8",
         "to": "t12",
         "kind": "related"
+      },
+      {
+        "from": "e9",
+        "to": "always-on-agent",
+        "kind": "continues"
       }
     ]
   }

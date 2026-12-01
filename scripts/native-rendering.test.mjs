@@ -20,6 +20,7 @@ test('native releases render bilingual materials and retain the completed prepar
     const data = await server.ssrLoadModule('/src/data.ts');
     const prep = {
       slug: 'native-rendering-fixture', topic: 'native-rendering-fixture',
+      youtubeLiveUrl: 'https://www.youtube.com/live/abcdefghijk',
       sources: [{ label: { en: 'Fixture source', ru: 'Источник' }, url: { en: '/materials/', ru: '/ru/materials/' } }],
       en: { title: 'Native prep fixture', description: 'Fixture description', intro: 'Fixture introduction', sections: [{ title: 'Native section', paragraphs: ['Native paragraph'] }], questions: ['Fixture question?'] },
       ru: { title: 'Подготовка тестового выпуска', description: 'Описание', intro: 'Введение', sections: [{ title: 'Раздел', paragraphs: ['Абзац'] }], questions: ['Вопрос?'] },
@@ -51,6 +52,11 @@ test('native releases render bilingual materials and retain the completed prepar
       assert.match(brief, /Native paragraph/);
       assert.match(brief, /href="\/preview\/materials\/">Fixture source/);
       assert.doesNotMatch(brief, /Episode published/);
+      for (const [lang, label] of [['en', 'Watch live on YouTube'], ['ru', 'Эфир на YouTube']]) {
+        for (const route of ['', `prep/${prep.slug}`]) {
+          assert.ok(html(lang, route).includes(`href="${prep.youtubeLiveUrl}" class="button primary">${label}`));
+        }
+      }
     });
 
     data.episodes.unshift(episode);
@@ -66,6 +72,10 @@ test('native releases render bilingual materials and retain the completed prepar
       assert.doesNotMatch(brief, /In preparation/);
       assert.match(html('en', 'prep'), /Episode published/);
       assert.doesNotMatch(html('en', ''), /Native prep fixture/);
+      for (const lang of ['en', 'ru']) {
+        assert.ok(!html(lang, `prep/${prep.slug}`).includes(prep.youtubeLiveUrl));
+        assert.ok(!html(lang, '').includes(prep.youtubeLiveUrl));
+      }
     });
 
     await t.test('native materials, participants and covers render in both languages without legacy provenance', () => {

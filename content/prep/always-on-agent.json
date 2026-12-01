@@ -1,0 +1,75 @@
+{
+  "slug": "always-on-agent",
+  "topic": "always-on-agent",
+  "en": {
+    "title": "S1E16 · The always-on AI agent. Can it take on an entire role?",
+    "description": "Live in Russian on Friday 4 December at 10:30 London time (13:30 in Moscow). Give an agent a job for a month. How will it choose what to do each morning? We’ll try two roles: a business analyst and the person who helps listeners discover our podcast.",
+    "intro": "Live in Russian on Friday 4 December at 10:30 London time (13:30 in Moscow). A customer offered Claudius, an AI shopkeeper, $100 for six cans of soda it could buy for $15. Claudius promised to keep the request in mind. It never took the order. In the next episode of 3 AImigo, we’ll ask what it takes for an agent to spot an opportunity like this and decide whether to pursue it.",
+    "sections": [
+      {
+        "title": "What would the agent work on first?",
+        "paragraphs": [
+          "Imagine the agent is a business analyst. Conversion is down, three similar complaints have reached support, and a competitor has shipped a feature. Which lead would it follow first? What would it check before asking the team to act?",
+          "Then we’ll turn to the 3 AImigo archive. Could the agent pick an older episode, suggest a fresh title and come back two weeks later to see whether the change helped listeners find it?"
+        ]
+      }
+    ],
+    "questions": [
+      "What job would you trust an agent to do for a month? What should it notice without a prompt from you?",
+      "What could the agent check for itself, and when would it need a person to make the call?",
+      "How would you compare the agent’s suggestion with an editor’s choice and a simple rule to decide whether the trial is worth continuing?"
+    ]
+  },
+  "ru": {
+    "title": "S1E16 · Круглосуточный AI-агент. Можно ли поручить ему целую роль?",
+    "description": "Прямой эфир на русском — в пятницу, 4 декабря, в 13:30 по Москве (10:30 по Лондону). Если агенту месяц никто не выдаёт задачи, как он решит, за что взяться утром? Обсудим это на двух примерах — в работе бизнес-аналитика и редакции нашего подкаста.",
+    "intro": "Прямой эфир на русском — в пятницу, 4 декабря, в 13:30 по Москве (10:30 по Лондону). Покупатель предложил агенту-продавцу Claudius сто долларов за шесть банок газировки. Такие же банки можно было купить за пятнадцать. Claudius пообещал учесть пожелание, а заказ так и не принял. В следующем выпуске 3 AImigo разберём, что нужно агенту, чтобы самому заметить такую возможность и решить, стоит ли за неё браться.",
+    "sections": [
+      {
+        "title": "Какую задачу агент выберет утром?",
+        "paragraphs": [
+          "Представим агента в роли бизнес-аналитика. Конверсия упала, в поддержку пришли три похожие жалобы, а у конкурента появилась новая функция. За какой сигнал он возьмётся первым и что проверит, прежде чем звать команду?",
+          "Затем заглянем в архив 3 AImigo. Сможет ли агент сам выбрать старый выпуск, предложить для него новый заголовок и через две недели выяснить, помогла ли замена найти слушателей?"
+        ]
+      }
+    ],
+    "questions": [
+      "Какую роль вы бы доверили агенту на месяц? Что он должен однажды заметить без вашей подсказки?",
+      "Что агент может проверить сам и в какой момент ему понадобится решение человека?",
+      "Как сравнить предложение агента с выбором редактора и с простым правилом, чтобы понять, стоит ли продолжать эксперимент?"
+    ]
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Background reading for S1E16",
+        "ru": "Лонгрид к S1E16"
+      },
+      "url": {
+        "en": "https://polomodov.tech/en/2026-11-30-standing-agent-roles/",
+        "ru": "https://polomodov.tech/2026-11-30-standing-agent-roles/"
+      }
+    },
+    {
+      "label": {
+        "en": "Slides for the episode",
+        "ru": "Слайды к выпуску"
+      },
+      "url": {
+        "en": "https://polomodov.tech/en/2026-11-30-standing-agent-roles-slides/",
+        "ru": "https://polomodov.tech/2026-11-30-standing-agent-roles-slides/"
+      }
+    },
+    {
+      "label": {
+        "en": "Project Vend: Anthropic’s account of the shop experiment",
+        "ru": "Project Vend — отчёт Anthropic об эксперименте с магазином"
+      },
+      "url": {
+        "en": "https://www.anthropic.com/research/project-vend-1",
+        "ru": "https://www.anthropic.com/research/project-vend-1"
+      }
+    }
+  ],
+  "youtubeLiveUrl": "https://www.youtube.com/watch?v=5HvmC_h8API"
+}
