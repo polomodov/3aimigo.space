@@ -129,6 +129,7 @@ export function validatePrep(prep, data) {
   assert.ok(data.map.nodes.some((node) => node.id === prep.topic), `${prep.slug}: unknown map topic`);
   if (prep.source) localPath(prep.source, 'prep.source');
   if (prep.sources) materialLinks(prep.sources, 'prep.sources');
+  if (prep.youtubeLiveUrl !== undefined) recording({ platform: 'youtube', url: prep.youtubeLiveUrl });
   for (const lang of languages) {
     const copy = prep[lang];
     for (const field of ['title', 'description', 'intro']) requireText(copy?.[field], `${prep.slug}.${lang}.${field}`);

@@ -38,7 +38,7 @@ export type TopicMapData = {
   edges: { from: string; to: string; kind: 'continues' | 'related' }[];
 };
 export type Prep = {
-  slug: string; topic: string; source?: string; sources?: MaterialLink[];
+  slug: string; topic: string; source?: string; sources?: MaterialLink[]; youtubeLiveUrl?: string;
 } & Localized<{
   title: string; description: string; intro: string; questions: string[]; sections?: Section[];
 }>;
