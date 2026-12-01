@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "topic": "t9",
+  "baseEpisodeHash": "dabd48a4fb49f47acd6456d44fbc89a79b32961ebd660cde347e27229ca7c00e",
+  "basePrepHash": null,
+  "episode": {
+    "id": "3-aimigo-s1e14-token-budgets",
+    "slug": "token-budgets",
+    "season": 1,
+    "number": 14,
+    "date": "2026-11-20",
+    "duration": "1:34:20",
+    "durationIso": "PT1H34M20S",
+    "title": {
+      "en": "Token Budgets / What Does AI Cost in Software Development?",
+      "ru": "Бюджет на токены / Сколько стоит AI в разработке?"
+    },
+    "intro": {
+      "en": [
+        "Why does the AI bill rise as tokens get cheaper? Alexander Polomodov, Evgeny Sergeev and Aleksey Litvinov look at the work developers now give models and how much of that spending a company can see.",
+        "Alexander explains how one game for a family trip turned into several. Aleksey describes how personal subscriptions escape company accounts and how one engineer ran up a bill by using a new model for every task.",
+        "Evgeny explains how requests for higher monthly allowances at Flo showed where shared tools could help and which roles typically needed more capacity."
+      ],
+      "ru": [
+        "Почему счёт за AI растёт даже при снижении цены токена? Александр Поломодов, Евгений Сергеев и Алексей Литвинов обсуждают, какие задачи разработчики начинают доверять моделям и что из этого видит компания в своих расходах.",
+        "Александр рассказывает, как вместо одной игры для семейной поездки получилось несколько. Алексей объясняет, как переход с личных подписок на корпоративные меняет отчётность, и вспоминает инженера, переключившего все задачи на новую модель.",
+        "Евгений рассказывает, как во Flo запросы на повышение месячного лимита помогли понять, кому нужны общие инструменты, а у каких ролей выше обычный расход."
+      ]
+    },
+    "topics": {
+      "en": [
+        "AI budgets",
+        "Cost per task",
+        "Spend tracking",
+        "Model selection"
+      ],
+      "ru": [
+        "Бюджет на AI",
+        "Стоимость задачи",
+        "Учёт расходов",
+        "Выбор модели"
+      ]
+    },
+    "media": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=D2CakhdUeHA"
+      },
+      {
+        "platform": "podster",
+        "url": "https://podster.fm/podcasts/3-aimigo/e/551093/byudzhet-na-tokeny-skolko-stoit-ai-v-razrabotke"
+      },
+      {
+        "platform": "yandex-music",
+        "url": "https://music.yandex.ru/album/43547353/track/158710533"
+      },
+      {
+        "platform": "apple-podcasts",
+        "url": "https://podcasts.apple.com/us/podcast/3-aimigo/id6804242419?i=1000803452809"
+      }
+    ],
+    "originalPath": "/3-aimigo/token-budgets",
+    "longreadPath": "/2026-11-10-token-budget-finops",
+    "summary": {
+      "en": {
+        "title": "What does it cost to finish a task with AI?",
+        "description": "How to compare AI models by cost per solved task, with the Harbor benchmarks, retries, incident.io’s spending and monthly allowances at Flo.",
+        "lead": "Before a trip, my children and I came up with several games. Then we wanted to play them offline on the plane. I used to spend much longer working out how to phrase even the first request. This time we could keep asking the model for one more thing. I checked the token bill afterwards. Engineering teams face much the same question when the monthly invoice arrives.",
+        "sourceNote": "Alexander Polomodov retells the conversation in the first person. Team examples and spending estimates reflect the speakers’ experience.",
+        "sections": [
+          {
+            "title": "Why the bill goes up",
+            "paragraphs": [
+              "Evgeny Sergeev breaks the bill into four factors. What does a token cost? How many tokens does an attempt consume? How many attempts does it take to get a task accepted? How many such tasks does the team take on in a month? A model can get cheaper while spending longer reasoning through each request. In my family’s case, getting one game working quickly made us want several more, plus an offline version.",
+              "Aleksey Litvinov points to another source of apparent growth. When a company starts buying subscriptions centrally, its books begin to show work employees previously paid for themselves. In other teams a change of model really does cause a spike. In one investigation, Aleksey traced the jump to an engineer who had begun using an expensive new model for every task. Those explanations call for quite different budget decisions.",
+              "The four factors explain the token bill. Aleksey points out that engineers are also paid for the time they spend experimenting, adapting tools after a model update and maintaining the internal platform. A provider discount can bring the cost of a call down while leaving those hours untouched. An annual budget needs an estimate for getting the platform ready as well as one for each subsequent task."
+            ]
+          },
+          {
+            "title": "What an experiment buys",
+            "paragraphs": [
+              "Aleksey gives engineers room to try tools at the outset. A tight cap on day one limits the range of tasks they can learn from. Later the question changes. A finance director has to decide how much of the engineering budget should go to models and what that money buys.",
+              "Pull requests are easy to count, but some never get merged. Even getting a change to users faster tells you little about its effect on the product. We follow the measures from adoption through delivery time to business outcomes. If a team never measured delivery time before, taking AI away for two weeks makes for a poor reconstruction of the past. Engineers have learned new ways of working and can go back to their personal subscriptions.",
+              "Evgeny and I covered both DX frameworks on Research Insights Made Simple. In episode 12 we discussed DX Core 4: speed, effectiveness, quality and business impact. In episode 11 we looked at the AI Measurement Framework. I show how I used it in practice. First find out who uses their subscription and which work they hand to an agent. Then look at delivery time, throughput and release quality. For a conversation with the business, one question remains: where did the freed-up hours go? If the team clears regressions faster while the changes users need stay in the backlog, a higher count of completed tasks tells only part of the story.",
+              "I would bring the product team into the discussion before anyone writes production code. Suppose the analytics show that a particular group of users arrives and soon leaves. The team can build several prototypes using its existing design system and test which one addresses those users’ problem. Only the chosen idea enters the delivery process. The bill will include those experiments even if most of the prototypes never ship."
+            ]
+          },
+          {
+            "title": "How to compare changes of different sizes",
+            "paragraphs": [
+              "One pull request updates a dependency. Another migrates part of a service. Counting them as equal units of work makes a change in the mix look like a change in productivity or cost. We discuss incident.io’s use of effort points to estimate the size of a shipped change. The points give the team a common scale for comparison. They remain an estimate, and the engineer’s time spent specifying and checking the work still counts.",
+              "One detail in the incident.io account caught our attention. After engineers switched to Opus 5.5, monthly AI spend per engineer fell to roughly a third of its previous level. A change of model was part of the savings story. Two invoices alone cannot tell you how much came from new prices and how much from shorter agent runs. Recording task type and size makes it possible to check what got cheaper within a comparable category."
+            ]
+          },
+          {
+            "title": "How much review a change warrants",
+            "paragraphs": [
+              "As spend at Flo began growing faster, Evgeny and his colleagues looked at different kinds of changes. One review tool they tried cost about $30 per pull request. For a minor Dependabot update covered by reliable CI, the team allows an automatic merge with a brief additional check. That decision depends on which failures the service’s tests already catch.",
+              "The same question applies to model choice and reasoning effort. During an audit Aleksey asks engineers to show him their screens. Sometimes the most expensive configuration is running on routine work and producing an unnecessarily complex solution. A fair comparison asks whether a cheaper setup can get a similar task accepted and how many retries it takes.",
+              "Faster delivery changes what users experience. If releases double and the failure rate stays flat, the number of failures roughly doubles too. Users experience individual incidents, so we suggest tracking the count alongside delivery speed."
+            ]
+          },
+          {
+            "title": "The Harbor benchmarks: what does one solution cost?",
+            "paragraphs": [
+              "About forty minutes in, I bring up a chart from our review of Harbor Adapters and Harbor-Index. The authors brought more than 80 benchmarks into a common format. For the large evaluation they used 54 of them, running eight models, including GPT, Claude and Gemini models, in different harnesses. The harness determines which tools an agent can use and how it moves to the next step. The researchers had to validate the adapters themselves: a ported task should still test what the original benchmark tested. Compute for the large evaluation cost around $300,000.",
+              "The chart groups tasks by how well the configurations actually performed on them. A run with a top-tier model cost more. Now look at the hardest group: the other models scored about 1%, the top tier about 4%. That is a gain of only three percentage points, yet roughly four times the yield for the same number of attempts. Even the stronger group came up empty most of the time.",
+              "I suggest changing the denominator. For work with a clear pass condition, add up the cost of every attempt, including failures, and divide by the number of accepted solutions. Suppose one configuration solves one task in a hundred attempts and another solves four. The second can spend nearly four times as much overall and still cost less per solution. That is an illustration using the rounded figures on the chart. A team needs its own spending data and its own acceptance test. Earning a benchmark score is some distance from getting a change reviewed and into users’ hands."
+            ]
+          },
+          {
+            "title": "Who decides which model gets the task?",
+            "paragraphs": [
+              "Evgeny offers a thought experiment. A strong model could plan the work and several cheaper ones could implement it in parallel. But if Haiku needs ten to fifteen attempts where Opus finishes in one turn, the cheaper call may produce much the same bill. Using Opus at maximum reasoning effort for every small edit can also be slow and expensive. Model choice and reasoning effort have to be evaluated together for a particular class of work.",
+              "Aleksey and I differ on how readily that pays off. In his experience, a company with more than a hundred engineers may save enough to fund a team to build a router. I find the case easier to make for a team that knows its own services. A few kinds of Dependabot updates can be routed by an explicit rule. At a company that runs a platform, a retail product and regulated payments, even the word “difficult” means different things across teams. Collect past runs, select representative tasks and try them with both the old and proposed settings. Then the team can see what the router saved and which tasks stopped passing after the switch."
+            ]
+          },
+          {
+            "title": "How a model router increased spending",
+            "paragraphs": [
+              "Aleksey recalls a team that tried to economise by picking a model for each prompt. Its router might send the next turn in the same conversation to a different model. The team had to pay for the accumulated context again and its bill went up. Aleksey suggested choosing the model at the start of a task. Subsequent turns on that task could then benefit from the cached context.",
+              "Aleksey also asks engineers to spend five to ten minutes dictating a brief before starting a difficult task. The exercise gives them time to recall constraints and collect the context the agent will need. When CI keeps catching the same failure, the team can move that check into the agent’s local environment. The next attempt can then be corrected before a change goes out for review.",
+              "Evgeny describes how Flo fed review findings back into development. After a session the team could match an agent’s actions to its pull request and the reviewer’s comments. A recurring comment could become a lint rule, an agent instruction or a CI check. The team tried a rule locally before rolling it out more widely.",
+              "I add one more signal to look for in a retrospective. An agent that gets stuck can keep going long after a successful one would have finished. The most expensive session may never produce a merged pull request at all. Trace when the attempts began repeating and where it would have made sense to stop. Turning that finding into a shared check can spare the next team the same expense."
+            ]
+          },
+          {
+            "title": "What Flo learned from requests for a higher limit",
+            "paragraphs": [
+              "Evgeny describes an iOS engineer whose bill stood out. The engineer was preparing a monorepo for agents, giving them a way to launch an emulator locally and step through application screens. That removed some manual testing for the whole team. An individual spending report would miss the time other people saved.",
+              "After the initial experiments, Flo set a monthly allowance of $1,000 per person. Someone who reaches it can explain the task to a manager and request more. Those requests showed the platform team where shared tools could help and which roles consistently needed more capacity. For some roles, Flo raised the default to $2,000. The allowance is what someone may spend without further approval. Actual usage varies widely.",
+              "Evgeny gives a sense of actual spending at Flo: around $40 per engineer per month at the median and around $4,000 at the 99th percentile. Under its enterprise agreement, assigning someone a seat does not in itself incur that amount. Aleksey answers a different question: how much to budget in advance. For an engineer working in one agent session on a subscription, his starting estimate is $200–500 a month. He thinks several parallel sessions could bring that into the thousands. To compare those figures, first establish whether they describe subscriptions, metered API use, actual spend or an allowance."
+            ]
+          },
+          {
+            "title": "When it makes sense to run inference in-house",
+            "paragraphs": [
+              "An API lets a company buy compute as needed. Buying accelerators means paying for capacity up front and taking responsibility for running it. If all developers share a time zone, they can be waiting for responses during the day while the hardware sits idle at night. We discuss scheduling background agent work overnight and serving teams in different time zones from the same installation.",
+              "In the Revolut example, some engineers started scheduling agent work outside office hours because the agents ran faster off peak. That is one way to make use of hardware already purchased. A company still choosing between an API and its own cluster faces a further question: who can keep the service running in production? Both accelerator utilisation and the team needed to operate the service affect the economics."
+            ]
+          },
+          {
+            "title": "What to bring to a budget review",
+            "paragraphs": [
+              "At the end of the episode I put two figures side by side for the year from Q3 2025 to Q3 2026. I quote token spending of roughly $10 million at the start and $425 million at the end. Alongside it I show DX’s TrueThroughput: median weekly pull requests per developer, weighted for complexity, rose about 75%. One figure measures total spend, the other the output of a typical developer. Dividing one growth rate by the other cannot tell us the return. That requires the full cost of engineering and the value of the changes that reached users.",
+              "I would start a budget discussion with a specific kind of work. If migrating an old system matters to the company, show what it now costs to carry out and verify a migration. A new product has a different starting point. In an existing system, engineers first have to assemble the context and prepare the environment. Agree with the business on what outcome would justify the investment before approving the amount."
+            ]
+          }
+        ],
+        "takeaways": [
+          "Break the bill into token price, tokens per attempt, attempts per accepted task and tasks per period. Each factor can move independently.",
+          "Within one task class, divide the cost of all runs, including failures, by the number of accepted solutions. That lets you compare an expensive model that succeeds more often with a cheaper one that needs retries.",
+          "Include the cost of reprocessing context when comparing models. Switching models in the middle of a task can undo the savings on an individual request.",
+          "A request for a higher allowance can reveal engineering work that saves a whole team time. Look at who benefits as well as who incurred the cost."
+        ],
+        "sources": [
+          {
+            "label": "Episode audio on Podster",
+            "url": "https://podster.fm/podcasts/3-aimigo/e/551093/byudzhet-na-tokeny-skolko-stoit-ai-v-razrabotke"
+          },
+          {
+            "label": "Episode video",
+            "url": "https://www.youtube.com/watch?v=D2CakhdUeHA"
+          },
+          {
+            "label": "Research Insights Made Simple #12 · Measuring Developer Productivity With DX Core 4 — mentioned at 21:00 (Podster)",
+            "url": "https://polomodov.tech/en/research-insights/dx-core-4/"
+          },
+          {
+            "label": "Research Insights Made Simple #11 · The AI Measurement Framework for assistants and agents — mentioned at 22:00 (Podster)",
+            "url": "https://polomodov.tech/en/research-insights/measuring-ai-code-assistants-and-agents/"
+          },
+          {
+            "label": "Research Insights Made Simple · Model or Harness — mentioned at 40:00 (Podster)",
+            "url": "https://polomodov.tech/en/research-insights/harbor-index-model-or-harness/"
+          },
+          {
+            "label": "Slides from the Harbor experiment review",
+            "url": "https://polomodov.tech/en/2026-10-17-harbor-index-model-or-harness/"
+          }
+        ]
+      },
+      "ru": {
+        "title": "Сколько стоит довести задачу до результата с AI",
+        "description": "Как сравнивать модели по цене решённой задачи. Бенчмарки Harbor, стоимость повторов, опыт incident.io и месячные лимиты во Flo.",
+        "lead": "Накануне поездки мы с детьми придумали несколько игр, а потом захотели играть в них без интернета в самолёте. Раньше я бы долго подбирал формулировку для первой же задачи. Теперь хватило нескольких просьб к модели, и только после этого я посмотрел на расход токенов. У инженерной команды тот же вопрос возникает в конце месяца, когда приходит счёт.",
+        "sourceNote": "Александр Поломодов пересказывает разговор от первого лица. Примеры из команд и оценки расходов передают опыт участников.",
+        "sections": [
+          {
+            "title": "Откуда берётся рост счёта",
+            "paragraphs": [
+              "Евгений Сергеев предлагает разложить траты за период на четыре множителя. Сколько стоит токен? Сколько токенов уходит на попытку? Сколько попыток нужно до принятия задачи? Сколько таких задач команда берёт за месяц? Модель может подешеветь и одновременно дольше рассуждать над каждым запросом. В моём примере возможность быстро сделать одну игру породила спрос и на другие игры, и на офлайн-версию.",
+              "Алексей Литвинов добавляет ещё одну причину роста. Когда компания впервые оплачивает подписки централизованно, в её отчёте появляется работа, за которую сотрудники уже платили сами. У других команд всплеск действительно вызван сменой модели. Во время разбора расходов Алексей увидел, как один инженер стал использовать новую дорогую модель для всех задач. Прежде чем менять лимит для всех, стоит выяснить, какая из этих историй стоит за цифрой.",
+              "У этих четырёх множителей есть граница: они объясняют счёт за токены. Алексей напоминает, что время инженера на эксперимент, перенастройку инструментов после обновления модели и поддержку внутренней платформы тоже оплачено. Скидка от провайдера снижает цену вызова, но не возвращает команде эти часы. Для годового бюджета полезно отдельно оценить, сколько стоит подготовить рабочую среду и во сколько потом обходится каждая следующая задача."
+            ]
+          },
+          {
+            "title": "Что считать результатом эксперимента",
+            "paragraphs": [
+              "На старте Алексей даёт инженерам пространство попробовать инструменты. Жёсткий потолок с первого дня ограничивает набор задач, на которых команда успеет чему-то научиться. Позже вопрос меняется. Финансовому директору предстоит решить, какую часть инженерного бюджета отдать моделям и что компания получит за эти деньги.",
+              "Число пул-реквестов легко собрать, но часть из них так и останется открытой. Даже изменение, дошедшее до пользователей быстрее, может не дать продуктового эффекта. В разговоре мы прослеживаем несколько стадий измерения — от освоения инструмента до времени поставки и результата для бизнеса. Если раньше команда не измеряла сроки, предложение забрать у инженеров AI на две недели ради контрольного замера плохо восстанавливает прошлое. Люди уже освоили новый способ работы и могут вернуться к личным подпискам.",
+              "Мы с Евгением уже разбирали обе модели DX в Research Insights Made Simple. В выпуске №12 мы обсуждали DX Core 4: скорость, эффективность, качество и влияние работы команды на бизнес. В выпуске №11 мы разбирали AI Measurement Framework. Я показываю, как применял его на практике. Сначала можно узнать, кто действительно использует выданную подписку и какую долю работы отдаёт агенту. Затем посмотреть на сроки поставки, пропускную способность и качество релизов. Для разговора с бизнесом нужен ещё один разрез: куда ушли высвободившиеся часы? Если команда быстрее исправляет регрессии, а самые нужные пользователям изменения всё ещё ждут в очереди, рост числа закрытых задач плохо описывает результат.",
+              "Поэтому я предлагаю начать разговор с продуктовой командой ещё до написания кода. В аналитике видно, например, что определённая группа пользователей приходит и быстро уходит. Можно дать команде собрать несколько прототипов в привычной дизайн-системе и проверить, какой из них решает проблему этих людей. Только выбранная гипотеза отправится в разработку. Расход на такие эксперименты появится в счёте, даже если большинство прототипов никто не станет доводить до релиза."
+            ]
+          },
+          {
+            "title": "Как сравнить две задачи разного размера",
+            "paragraphs": [
+              "Один пул-реквест обновляет зависимость, другой переносит часть сервиса. Если считать их за две одинаковые единицы работы, изменение состава задач будет выглядеть как скачок производительности или расходов. На примере incident.io мы обсуждаем effort points — баллы, которыми команда оценивает объём поставленного изменения. Они дают общий масштаб для сравнения. Оценка остаётся приблизительной, а время инженера на постановку и проверку тоже входит в работу.",
+              "В обсуждении incident.io была любопытная деталь: после перехода на Opus 5.5 месячные траты на AI в пересчёте на инженера снизились примерно втрое. За заголовком об экономии стояла в том числе смена самой модели. По двум счетам трудно определить, сколько дали новые тарифы и сколько — более короткая работа агента. Если сохранять тип и размер задач, после обновления можно проверить, стала ли дешевле хотя бы одна сопоставимая категория."
+            ]
+          },
+          {
+            "title": "Сколько проверки заслуживает изменение",
+            "paragraphs": [
+              "Когда счёт во Flo стал расти быстрее, Евгений с коллегами разобрал работу по видам изменений. В одном из опробованных инструментов ревью обходилось примерно в 30 долларов за пул-реквест. Например, для небольшого обновления зависимости от Dependabot, которое покрывает надёжный CI, команда допускает автоматическое слияние с короткой дополнительной проверкой. Такой порядок опирается на то, какие ошибки уже умеют ловить тесты конкретного сервиса.",
+              "Та же логика работает при выборе модели и глубины рассуждения. На разборах Алексей просит инженера показать рабочий экран. Так выясняется, что для рутинной задачи постоянно включена самая дорогая конфигурация, а результат ещё и сложнее поддерживать. Чтобы выбрать настройку, нужно посмотреть, доводит ли более дешёвый вариант такую же задачу до приёмки с приемлемым числом повторов.",
+              "При неизменной доле неудачных релизов двукратный рост числа выкладок даст примерно вдвое больше сбоев. Пользователь сталкивается с каждым из них. Поэтому рядом со скоростью мы предлагаем смотреть и на абсолютное число проблем."
+            ]
+          },
+          {
+            "title": "Бенчмарки Harbor: сколько стоит одно решение",
+            "paragraphs": [
+              "Около сороковой минуты я показываю график из нашего разбора Harbor Adapters and Harbor-Index. Авторы привели более 80 бенчмарков к общему формату. Для большого эксперимента взяли 54 из них и запустили восемь моделей, в том числе GPT, Claude и Gemini, в разных обвязках. Обвязка определяет, какими инструментами агент пользуется и как переходит к следующему шагу. Авторам пришлось проверить и сами адаптеры: после переноса задача должна по-прежнему проверять то, что проверяла в исходном бенчмарке. На вычисления для масштабной оценки ушло порядка 300 тысяч долларов.",
+              "На графике задачи сгруппированы по тому, насколько хорошо с ними в среднем справлялись модели в разных обвязках. Один прогон старшей модели стоил дороже. Но посмотрите на самую трудную группу: у остальных моделей оценка была около 1%, у старших — около 4%. Абсолютная разница всего три процентных пункта. В пересчёте на одинаковое число попыток это примерно вчетверо больше результата. При этом даже у сильной группы подавляющая доля попыток осталась без успеха.",
+              "Я предлагаю сменить знаменатель. Для задач с однозначной приёмкой сложите расходы на все попытки, в том числе неудачные, и разделите на число принятых решений. Если на одной и той же сотне попыток одна конфигурация дала одно решение, а другая четыре, вторая может потратить почти вчетверо больше и всё ещё оказаться дешевле в расчёте на решение. Это иллюстрация по округлённым цифрам графика. Для собственной команды нужны её реальные расходы и критерий приёмки. Балл на бенчмарке ещё не означает, что изменение прошло ревью и дошло до пользователей."
+            ]
+          },
+          {
+            "title": "Кто решает, какой модели достанется задача",
+            "paragraphs": [
+              "Евгений предлагает мысленный эксперимент. Можно поручить план сильной модели, а реализацию раздать нескольким недорогим. Но если Haiku понадобится десять–пятнадцать попыток там, где Opus справится за один ход, более дешёвый вызов вполне может дать тот же счёт. С другой стороны, назначать Opus с максимальной глубиной рассуждения на каждую мелкую правку дорого и медленно. Выбирать приходится одновременно модель, глубину рассуждения и класс задач, для которого это сочетание работает.",
+              "Здесь мы с Алексеем расходимся в оценке трудоёмкости. По его опыту, в организации с сотней с лишним инженеров экономия может окупить отдельную разработку маршрутизатора. Мне проще поверить в расчёт для команды, которая хорошо знает свои сервисы. Для нескольких типов обновлений Dependabot можно задать явное правило. Когда в одной компании соседствуют платформа, розничный продукт и платежи с регуляторными ограничениями, даже слово «сложная» означает для них разное. Придётся собрать историю попыток, отобрать типичные задачи и прогнать их с прежними и новыми настройками. Тогда видно, что маршрутизатор сэкономил и какие задачи после переключения перестали проходить проверку."
+            ]
+          },
+          {
+            "title": "Как маршрутизатор моделей увеличил расходы",
+            "paragraphs": [
+              "Алексей вспоминает команду, которая хотела экономить, подбирая модель для каждого промпта. Следующую реплику в том же диалоге маршрутизатор мог передать другой модели. Накопленный контекст приходилось оплачивать заново, и счёт за систему вырос. Алексей предложил выбирать модель в начале задачи. Тогда последующие обращения в ходе этой работы могут повторно использовать накопленный контекст.",
+              "Есть и другой способ сократить повторы. Перед сложной задачей Алексей предлагает инженеру поставить таймер на пять–десять минут и надиктовать постановку, вспомнить ограничения, собрать контекст. Если один и тот же сбой регулярно доходит до CI, команде стоит перенести соответствующую проверку в локальную среду агента. Следующую попытку можно исправить ещё до отправки изменений на ревью.",
+              "Евгений описывает, как такую обратную связь получали во Flo. После сессии сопоставляли действия агента, его пул-реквест и замечания ревьюера. Повторяющееся замечание могло стать правилом линтера, инструкцией для агента или проверкой CI. Правило испытывали на одной команде и только затем распространяли дальше.",
+              "Я добавляю ещё один сигнал для такой ретроспективы. Агент, попавший в тупик, может продолжать работу гораздо дольше агента, который справился. Тогда самая дорогая сессия вообще не оставит за собой принятого пул-реквеста. При разборе расходов стоит восстановить, когда попытки начали повторяться и где агенту следовало остановиться. Если это станет общей проверкой, следующей команде уже не придётся заново оплачивать тот же урок."
+            ]
+          },
+          {
+            "title": "Что во Flo узнали из запросов на повышение лимита",
+            "paragraphs": [
+              "Евгений рассказывает об iOS-инженере, у которого был заметно выше счёт. Он готовил монорепозиторий к работе агентов. Агент смог локально поднять эмулятор и пройти по экранам приложения, сняв с команды часть ручного тестирования. Если смотреть только на расходы этого сотрудника, общая экономия труда останется невидимой.",
+              "После первых экспериментов во Flo установили базовый месячный лимит в 1 000 долларов на человека. Когда он исчерпан, сотрудник объясняет задачу менеджеру и может получить больше. По этим запросам команда увидела, кому нужны общие инструменты и у каких специальностей систематически выше расход. Для некоторых функций базовый лимит подняли до 2 000 долларов. Лимит здесь обозначает сумму, доступную без отдельного согласования. Фактические траты у людей сильно различаются.",
+              "Евгений приводит порядок фактических расходов во Flo: около 40 долларов на инженера в месяц у медианы и около 4 000 долларов на уровне 99-го процентиля. У компании корпоративный договор, и выдача дополнительного места сама по себе не означает такой расход. Алексей отвечает на другой вопрос — сколько заложить в план. Для инженера, который работает с одним агентом по подписке, он ориентируется на 200–500 долларов в месяц. Несколько параллельных сессий могут, по его оценке, обойтись уже в несколько тысяч. Перед сравнением этих сумм нужно уточнить, идёт ли речь о подписках, оплате по API, фактическом потреблении или доступном лимите."
+            ]
+          },
+          {
+            "title": "Когда имеет смысл свой инференс",
+            "paragraphs": [
+              "При оплате через API компания покупает вычисления по мере надобности. При покупке ускорителей она заранее оплачивает мощность и берёт на себя эксплуатацию. Если все разработчики работают в одном часовом поясе, днём они ждут ответа, а ночью оборудование простаивает. В эфире обсуждаем практику ставить фоновые задачи агентам на ночь и случай, когда одна установка обслуживает команды в разных часовых поясах.",
+              "В обсуждаемом примере Revolut часть инженеров стала ставить агентам задания на нерабочее время: вне дневного пика те отвечали быстрее. Это один способ использовать уже купленное оборудование. Для компании, которая только выбирает между API и своим кластером, остаётся второй вопрос. Есть ли у неё люди, которые смогут держать сервис доступным в продакшене? Высокая загрузка ускорителей и команда эксплуатации вместе определяют экономику такого решения."
+            ]
+          },
+          {
+            "title": "Что принести на защиту бюджета",
+            "paragraphs": [
+              "В конце эфира я привожу две цифры за период между третьими кварталами 2025 и 2026 годов. В моём пересказе расходы на токены выросли примерно с 10 до 425 миллионов долларов. Рядом я показываю TrueThroughput из отчёта DX: медианное число пул-реквестов на разработчика за неделю, взвешенных по сложности, выросло примерно на 75%. Первый показатель описывает суммарные расходы, второй — работу типичного разработчика. Делить один прирост на другой смысла нет. Чтобы судить об окупаемости, нужно знать, сколько стоила разработка в целом и какую пользу принесли изменения.",
+              "На защите бюджета я бы начал с конкретного вида работ. Если для компании важен перенос старой системы, уместно показать, сколько теперь стоит выполнить и проверить миграцию. В новом продукте другой старт: в существующей системе придётся сначала собрать контекст и подготовить среду. До согласования суммы стоит договориться с бизнесом, по какому результату он оценит эти вложения."
+            ]
+          }
+        ],
+        "takeaways": [
+          "При разборе счёта проверьте цену токена, объём одной попытки, число попыток до приёмки и количество задач за период. Каждый множитель может меняться независимо.",
+          "Для одного класса задач разделите стоимость всех прогонов, включая неудачные, на число принятых решений. Так можно сравнить дорогую модель, которая чаще справляется, и дешёвую, которой нужны повторы.",
+          "При сравнении моделей учитывайте повторную оплату контекста. Смена модели посреди задачи способна свести на нет экономию на цене запроса.",
+          "Запрос на увеличение лимита помогает найти инженерную работу, которая экономит время целой команде. Сопоставьте расход с тем, кто пользуется результатом."
+        ],
+        "sources": [
+          {
+            "label": "Аудиозапись выпуска на Podster",
+            "url": "https://podster.fm/podcasts/3-aimigo/e/551093/byudzhet-na-tokeny-skolko-stoit-ai-v-razrabotke"
+          },
+          {
+            "label": "Видеозапись выпуска",
+            "url": "https://www.youtube.com/watch?v=D2CakhdUeHA"
+          },
+          {
+            "label": "Research Insights Made Simple №12 · Как измерять продуктивность разработчиков с DX Core 4 — упоминание 21:00 (Podster)",
+            "url": "https://polomodov.tech/research-insights/dx-core-4"
+          },
+          {
+            "label": "Research Insights Made Simple №11 · AI Measurement Framework для ассистентов и агентов — упоминание 22:00 (Podster)",
+            "url": "https://polomodov.tech/research-insights/measuring-ai-code-assistants-and-agents"
+          },
+          {
+            "label": "Research Insights Made Simple · Модель или обвязка — упоминание 40:00 (Podster)",
+            "url": "https://polomodov.tech/research-insights/harbor-index-model-or-harness"
+          },
+          {
+            "label": "Слайды к разбору эксперимента Harbor",
+            "url": "https://polomodov.tech/2026-10-17-harbor-index-model-or-harness/"
+          }
+        ]
+      }
+    },
+    "covers": {
+      "en": "/covers/token-budgets-en.webp",
+      "ru": "/covers/token-budgets-ru.webp"
+    },
+    "participants": [
+      {
+        "name": {
+          "en": "Alexander Polomodov",
+          "ru": "Александр Поломодов"
+        },
+        "role": {
+          "en": "CTO & Technical Fellow · AI4SDLC",
+          "ru": "CTO & Technical Fellow · AI4SDLC"
+        },
+        "url": "https://polomodov.tech/"
+      },
+      {
+        "name": {
+          "en": "Evgeny Sergeev",
+          "ru": "Евгений Сергеев"
+        },
+        "role": {
+          "en": "Head of AI Platform · Flo Health",
+          "ru": "Руководитель AI-платформы · Flo Health"
+        },
+        "url": "https://www.linkedin.com/in/esergueev/"
+      },
+      {
+        "name": {
+          "en": "Aleksey Litvinov",
+          "ru": "Алексей Литвинов"
+        },
+        "role": {
+          "en": "Principal Engineer, author of the AI-Assisted Engineering book and program",
+          "ru": "Principal Engineer, автор книги и программы по AI-Assisted Engineering"
+        },
+        "url": "https://alekseilitvinau.com/"
+      }
+    ],
+    "publication": {
+      "reviewedAt": "2026-12-01T11:59:18.751Z",
+      "contentSha256": "cb11cf026232e1175e8f50b967a85a67c579026769d419fd86e59c0b0b8f2bda",
+      "sourceKind": "transcript",
+      "sourceSha256": "1f82d65eef9b33a83b9f3ae2135be4d86c8dcbc3ead910336e5ac882cbb33d17"
+    }
+  },
+  "recordingSource": {
+    "kind": "transcript",
+    "path": ".private/transcripts/token-budgets.txt"
+  }
+}

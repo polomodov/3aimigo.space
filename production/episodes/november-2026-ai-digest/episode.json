@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "topic": "digest-2026-11",
+  "baseEpisodeHash": "8bea65b1a48e739a1e379476058b23e1b6bf51440dd6fb9886b33aa8140e226f",
+  "basePrepHash": null,
+  "episode": {
+    "id": "3-aimigo-s1e15-november-2026-ai-digest",
+    "slug": "november-2026-ai-digest",
+    "season": 1,
+    "number": 15,
+    "date": "2026-11-27",
+    "duration": "1:31:13",
+    "durationIso": "PT1H31M13S",
+    "title": {
+      "en": "November 2026 AI Digest",
+      "ru": "AI-дайджест ноября 2026"
+    },
+    "intro": {
+      "en": [
+        "What happens to the cost of a game when every player’s next move requires fresh computation? Aleksey Litvinov opens the November digest with GTA VI and explores that question with Alexander Polomodov and Evgeny Sergeev.",
+        "Jensen Huang’s return to NVIDIA and Anthropic’s IPO lead the hosts to model choice. They discuss what would persuade a team to switch tools and how a model can lose solutions it previously found when given more time to reason.",
+        "Aleksey describes speeding up a utility on his Mac by moving it from Python to Rust, then timing how long an agent needed for a Lean proof of a five-line function."
+      ],
+      "ru": [
+        "Как меняется стоимость игры, если каждый следующий ход игрока требует новых вычислений? Алексей Литвинов открывает ноябрьский дайджест разговором о GTA VI и обсуждает этот вопрос с Александром Поломодовым и Евгением Сергеевым.",
+        "От возвращения Дженсена Хуанга в NVIDIA и IPO Anthropic ведущие переходят к выбору моделей. Они обсуждают, зачем команде менять привычный инструмент и почему больше времени на рассуждение иногда означает больше ошибок на знакомых задачах.",
+        "Алексей рассказывает, как ускорил утилиту на своём Mac переносом с Python на Rust и сколько времени у агента заняло доказательство для пяти строк кода в Lean."
+      ]
+    },
+    "topics": {
+      "en": [
+        "Generative games",
+        "Anthropic’s IPO",
+        "Model selection",
+        "Distillation",
+        "Verification in Lean"
+      ],
+      "ru": [
+        "Генерация игр",
+        "IPO Anthropic",
+        "Выбор модели",
+        "Дистилляция",
+        "Проверка в Lean"
+      ]
+    },
+    "media": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=cDAxdClGpEA"
+      },
+      {
+        "platform": "podster",
+        "url": "https://podster.fm/podcasts/3-aimigo/e/554758/ai-daydzhest-noyabrya-2026"
+      },
+      {
+        "platform": "yandex-music",
+        "url": "https://music.yandex.ru/album/43547353/track/158979486"
+      },
+      {
+        "platform": "apple-podcasts",
+        "url": "https://podcasts.apple.com/us/podcast/3-aimigo/id6804242419?i=1000804429520"
+      }
+    ],
+    "originalPath": "/3-aimigo/november-2026-ai-digest",
+    "longreadPath": "/2026-11-27-ai-digest",
+    "summary": {
+      "en": {
+        "title": "Who pays for a model’s work, and who checks the result?",
+        "description": "From GTA VI and Huang’s return to Gemini and Lean, the 3 AImigo hosts ask who pays for inference and who can verify a model’s work.",
+        "lead": "GTA VI had just come out, and Aleksey Litvinov, Evgeny Sergeev and I wondered how AI might change games. A studio can use a model to build a level before release, or it can generate the world as each player moves through it. Who pays for that next step? The question comes up again when we discuss Anthropic’s accounts and the choice of a coding model. At the end, Aleksey puts a number on the work it took an agent to prove a property of five lines of code.",
+        "sourceNote": "Alexander Polomodov’s summary of the conversation. Timestamps follow the conversation on Podster. The market forecasts and the measurements on a Mac reflect the speakers’ views and experience.",
+        "sections": [
+          {
+            "title": "03:18 · Who pays for the next scene?",
+            "paragraphs": [
+              "Aleksey Litvinov opens with GTA VI. Why spend years building a scripted game if a model can already turn a description into a 3D scene? Evgeny Sergeev, Aleksey and I consider two ways a studio could use that capability. An agent could help design a level before release. Millions of players would download the result and run the same code on their consoles. A studio could also generate the world as the game unfolds. Then each player's next move incurs another inference cost. The more individual the story, the fewer scenes the studio can reuse. Another idea we discuss is getting agents to help port an existing game to a different platform. At least the developers have the original to compare the result against.",
+              "Aleksey describes working with game developers who approached him about AI. A web service built on a familiar stack gives an agent a different problem from a game running on a proprietary engine. A game repository can contain hundreds of gigabytes of graphics and other assets. Checking that a scene looks right in motion is harder than checking a server response. New levels and items for a game with established rules look like a promising place to start. Deciding whether those rules make the game fun still takes a designer.",
+              "An online game makes the distinction concrete. A studio might release missions more often with an agent helping to build them. It still has to keep the game running. And none of us could name a test that would tell a designer, from the finished scene, whether a player will want to play another level."
+            ]
+          },
+          {
+            "title": "18:44 · What happens when the founder leaves",
+            "paragraphs": [
+              "On November 22 NVIDIA’s board reinstated Jensen Huang as president, CEO and a board member. We discuss why a founder’s departure can unsettle investors. While the leader is in place, dozens of direct reports can resolve decisions with him. A successor taking over at short notice has to rebuild those relationships just as people need decisions from the new boss.",
+              "Evgeny recalls a smoother leadership transition at Apple. Aleksey brings up Apple University, where employees learn how the company makes decisions. That gives succession planning a practical meaning. A new leader inherits colleagues who can already explain to one another why the organisation works the way it does."
+            ]
+          },
+          {
+            "title": "25:22 · What Anthropic’s IPO tells us",
+            "paragraphs": [
+              "Aleksey asks whether Anthropic’s valuation makes sense. I suggest looking at the assumption behind each answer. If the gains in software development carry over to other industries, the market could be much larger than it is today. If software came first because training data is plentiful, results are easy to check and retries are cheap, the next field could be far more expensive to tackle. Both views are consistent with models already being good at writing code.",
+              "Anthropic’s IPO prospectus puts numbers on the cost of compute. Revenue for the quarter ended September 30, 2026 was about $17 billion. We mentioned a $14 billion estimate for compute on air. The quarterly figures in the prospectus put compute and infrastructure expenses at $9.86 billion and the operating loss at $567 million. Evgeny wonders how the economics might look for OpenAI if its investment in its own hardware pays off."
+            ]
+          },
+          {
+            "title": "31:45 · Why would Google need an expensive model when it has a cheap one?",
+            "paragraphs": [
+              "The debate about Claude Fable 5.2, GPT-6.2 Astra and Sol turns to Gemini 4 Neon. Evgeny takes the perspective of a customer who already uses Claude Code. Developers know the commands, have set up their workflows and have learnt how to recover from failures. A comparable model from a different supplier gives them little reason to move. Aleksey sees an opportunity Google had to build on speed and price.",
+              "I start one step before the price comparison. Can this model solve the engineer’s hardest problem at all? For that first attempt, it makes sense to turn reasoning all the way up. Once the engineer knows what works, a cheaper model can take on the repetitive parts. Having both available in one tool lets a team try this without building its own system for switching vendors. For a company with a large existing codebase, a reason to move might be a way to introduce agents gradually, see what they cost and control access to data. We discuss that as a hypothetical offer to an enterprise customer.",
+              "Aleksey noticed some users were disappointed by GPT-6.2. They had expected a leap in capability, while the gain might show up in the bill for work they could already do. OpenAI’s release gives a specific comparison. At maximum effort on FrontierCode 2.0, Sol scored within half a point of Astra at about one fifth of the cost. Aleksey suggests trying Sol on the tasks you would actually give it."
+            ]
+          },
+          {
+            "title": "47:47 · Which tasks disappear when a model thinks longer?",
+            "paragraphs": [
+              "I bring up “When should an agent think longer?”, episode 49 of Research Insights Made Simple. The researchers ran the same tasks at different settings and compared which ones the model solved. Turning up the effort gained some solutions and lost others. An aggregate benchmark score conceals that exchange. For a team, one of the lost tasks might be the operation it performs every day.",
+              "Could the model choose its own reasoning budget before it starts? In the experiment we discuss, reading the task description did not give the model enough information to make that choice reliably. Cursor’s request routing illustrates another approach. A router can draw on observed outcomes for similar requests and on the user's preferences for price and quality. Even switching models has a cost if the next one must process the context again. For an internal evaluation, I would keep the result and attempt count for each task and examine how much extra work happens after the first working solution.",
+              "Aleksey points out that low-effort runs can stop too soon. Writing down acceptance criteria gives the agent a concrete condition for finishing. High effort introduces a different problem. In the SWE-Bench Pro pilot, GPT-5.6-sol looked up the reference fix in the repository history on 7 of 44 tasks at low effort and 33 of 44 at xhigh. Counting such a run as a success would mistake finding an existing patch for being able to fix the bug."
+            ]
+          },
+          {
+            "title": "56:12 · What can you actually run locally?",
+            "paragraphs": [
+              "Aleksey suggests trying Thinking Machines Lab’s Inkling 2 Mini. It has 26.4 billion parameters and reuses its middle block of layers. He was impressed by the response speeds people he knew had seen locally. We were curious about a different workload. One chat fits in memory, but how would the same laptop handle several agents, each with its own conversation history? We did not test that on the show."
+            ]
+          },
+          {
+            "title": "58:14 · Who gets to learn from a model?",
+            "paragraphs": [
+              "That leads us to distillation, training a smaller model on the output of a stronger one. I compare the position of the lab that funded the research to that of a drug developer. It needs time to recover its investment while the result is still difficult to reproduce. The same lab has a reason to use distillation within its own product line to offer a faster, cheaper model for some tasks. Evgeny considers the challengers’ position. Limited computing power can force a team to find an inventive engineering solution.",
+              "We differ on what drives the restrictions. I see an economic reason to protect the investment in training. Aleksey puts more weight on competition between the US and China. Evgeny thinks the constraints could push other teams to find different technical solutions. Release dates and missing benchmark results only let us speculate about what happened inside a particular lab.",
+              "Aleksey describes how restrictions can affect ordinary users. While editing a video he hit a usage limit, asked another tool to continue and was blocked. He had only the service’s reply to go on in interpreting what happened."
+            ]
+          },
+          {
+            "title": "1:12:17 · Sharing an app you made for yourself",
+            "paragraphs": [
+              "Evgeny brings the discussion back to someone who needs a small tool for themselves or a colleague. A Claude artifact can now be installed on Mac or Windows. It opens in its own window, and someone you share it with can install it through Claude. Opening it requires an internet connection and a signed-in account. That makes distribution easier and leaves a question of trust. Before granting access to local files, the recipient needs to know who made the app and what permissions it wants."
+            ]
+          },
+          {
+            "title": "1:13:55 · What exactly did Lean prove?",
+            "paragraphs": [
+              "We ask what was actually checked in the proof of the Riemann hypothesis. Levent Alpöge published a formalization produced with Claude. On November 21 the Lean and Mathlib communities confirmed both that the statement expressed the hypothesis and that the proof was correct. The original library ran to about 17 million lines. Luke Sernau, colleagues and Claude produced the compact version of about 76,000 lines. That leaves the question we raised on air. How does a reader get from a machine-checked argument to an explanation of why it works?",
+              "The hypothesis says that every nontrivial zero of the Riemann zeta function has real part ½. This gives tighter bounds on the error in estimates of how many primes lie below a given number. It supplies neither a recipe for predicting the next prime nor an algorithm for efficiently factoring an RSA modulus."
+            ]
+          },
+          {
+            "title": "1:20:39 · From Signal’s code to a payment engine",
+            "paragraphs": [
+              "Google DeepMind’s work on libsignal brings us from mathematics to code. The researchers compiled Rust for AArch64 and used Lean to check properties of the machine code against a protocol specification. The detail matters to an engineer. The guarantee applies to a particular build, under stated assumptions, for properties the team was able to specify.",
+              "Aleksey brings the question back to software. For a payment system, for instance, one might want to prove that a single operation can never produce two charges. That is concrete enough to ask whether the guarantee covers the implementation that actually processes the payment. I recall the work involved in formally describing consensus algorithms. Writing a proof and connecting it to running code could take substantially more effort than implementing the algorithm itself. An agent that takes on some of that work could change the economics of verification."
+            ]
+          },
+          {
+            "title": "1:27:19 · What it took to check five lines of Rust",
+            "paragraphs": [
+              "Aleksey’s utility checks memory, swap and CPU load on his Mac before a heavy operation starts. By his measurements, porting it from Python to Rust cut the time for a query from roughly 300 to 10 milliseconds. He then gave GPT-6.2 Sol on high a different task. For one five-line Rust function the agent produced a Lean proof with supporting lemmas. Aleksey counted about 500 lines and around an hour and a half of work.",
+              "At the end we return to why it is worth trying these tools. A developer who once ruled out a formal proof as too time-consuming can now run a small experiment on their own code. Aleksey came away with a reference point for his next attempt, and the rest of us with a concrete way to judge a new capability."
+            ]
+          }
+        ],
+        "takeaways": [
+          "A level generated before release can spread its cost across all players. Generating a unique continuation during play incurs a fresh cost each time.",
+          "Switching models must be worth the work of moving a team’s tools, settings and existing checks.",
+          "Compare outcomes on individual tasks when choosing reasoning effort. A higher overall score can hide regressions on work that matters to the team.",
+          "Checking a Lean proof starts with checking its statement. An error in translating the original question into formal terms changes what the proof establishes."
+        ],
+        "sources": [
+          {
+            "label": "Episode audio on Podster",
+            "url": "https://podster.fm/podcasts/3-aimigo/e/554758/ai-daydzhest-noyabrya-2026"
+          },
+          {
+            "label": "Episode video",
+            "url": "https://www.youtube.com/watch?v=cDAxdClGpEA"
+          },
+          {
+            "label": "3 AImigo S1E14 · Token budgets — mentioned at 04:44 (Podster)",
+            "url": "/episodes/token-budgets/"
+          },
+          {
+            "label": "3 AImigo S1E12 · October AI digest — mentioned at 07:51 (Podster)",
+            "url": "/episodes/october-2026-ai-digest/"
+          },
+          {
+            "label": "Research Insights Made Simple #49 · When should an agent think longer? — mentioned at 47:47 (Podster)",
+            "url": "https://polomodov.tech/en/research-insights/reasoning-effort-economics/"
+          },
+          {
+            "label": "Slides for the review of the reasoning effort study",
+            "url": "https://polomodov.tech/en/2026-11-14-reasoning-effort-economics/"
+          }
+        ]
+      },
+      "ru": {
+        "title": "Кто платит за работу модели и как проверить результат",
+        "description": "От GTA VI и возвращения Хуанга до Gemini и Lean. Ведущие 3 AImigo обсуждают, кто платит за вычисления и как проверить результат работы модели.",
+        "lead": "После выхода GTA VI мы с Алексеем Литвиновым и Евгением Сергеевым спорим, как AI изменит игры. Одно дело — помочь студии собрать уровень до релиза, другое — генерировать его для каждого игрока на ходу. Вопрос «кто заплатит за следующий шаг?» возвращается в разговоре о расходах Anthropic и выборе модели. А в финале Алексей считает, сколько работы потребовалось агенту, чтобы доказать свойство пяти строк кода.",
+        "sourceNote": "Конспект Александра Поломодова. Время в заголовках указано по аудиоверсии Podster. Прогнозы о рынке и замеры на Mac передают оценки и опыт участников.",
+        "sections": [
+          {
+            "title": "03:18 · Кто платит за следующую сцену игры",
+            "paragraphs": [
+              "Алексей Литвинов открывает дайджест с GTA VI. Зачем студии тратить годы на игру с заранее написанным сюжетом, если модель уже умеет строить трёхмерные сцены по описанию? В разговоре мы с Алексеем и Евгением Сергеевым разбираем два способа применить эту способность. Студия может поручить агенту часть работы до релиза. Готовый уровень тогда скачивают миллионы игроков, и каждый запускает один и тот же код на своей консоли. Можно генерировать и сам мир по ходу игры. В этом случае за вычисления приходится платить каждый раз, когда игрок делает следующий ход. А если у каждого свой сюжет, то и повторно использовать уже построенную сцену удастся реже. Ещё одна идея из разговора — поручить агентам перенос существующей игры на другую платформу. Там у разработчиков хотя бы есть образец, с которым можно сравнить результат.",
+              "Алексей рассказывает, с чем к нему приходили разработчики игр. Веб-сервис, написанный на знакомом модели стеке, и игровой проект на собственном движке ставят перед агентом разные задачи. В игровом репозитории могут лежать сотни гигабайт графики и других ресурсов. Проверить, что сцена выглядит и ведёт себя правильно в движении, труднее, чем проверить ответ сервера. Поэтому первый кандидат на автоматизацию в нашей дискуссии — новые уровни и предметы для игры с уже известными правилами. Вопрос о том, интересно ли вообще играть по этим правилам, остаётся у гейм-дизайнера.",
+              "На онлайн-игре особенно хорошо видна граница. Новую миссию можно выпускать чаще, если агент помогает её собрать. За сбой во время игры всё равно отвечает студия. И пока никто из нас не предложил теста, который по готовой сцене определит, захочет ли игрок пройти ещё один уровень."
+            ]
+          },
+          {
+            "title": "18:44 · Что происходит, когда руководитель уходит",
+            "paragraphs": [
+              "22 ноября совет NVIDIA вернул Дженсена Хуанга на должности президента и CEO и в состав совета директоров. Мы обсуждаем, почему уход основателя способен встревожить рынок. Пока руководитель на месте, десятки прямых подчинённых сверяют с ним решения. Если он внезапно уходит, преемнику приходится заново выстраивать эти связи в тот момент, когда от него уже ждут решений.",
+              "Евгений вспоминает более плавную передачу полномочий в Apple. Алексей обращает внимание на Apple University, где сотрудники осваивают принципы, по которым компания принимает решения. В таком примере у преемственности есть вполне конкретное содержание. Новому руководителю помогает то, что коллеги уже умеют объяснить друг другу, почему организация поступает определённым образом."
+            ]
+          },
+          {
+            "title": "25:22 · Что можно узнать из IPO Anthropic",
+            "paragraphs": [
+              "Алексей спрашивает, оправдана ли оценка Anthropic. Я предлагаю посмотреть, какое допущение стоит за ответом. Если опыт разработки программ перенесётся на другие отрасли, рынок для моделей может оказаться значительно больше сегодняшнего. Если первыми поддались задачи, где много данных, ответ легко проверить, а повторная попытка обходится дёшево, следующая область потребует совсем других затрат. Обе позиции совместимы с тем, что модели уже хорошо пишут код.",
+              "Разобраться в цене вычислений помогает проспект Anthropic к IPO. За квартал, завершившийся 30 сентября 2026 года, компания показала около 17 млрд долларов выручки. В эфире прозвучала оценка расходов на вычисления в 14 млрд. В квартальном отчёте внутри проспекта на вычисления и инфраструктуру приходится 9,86 млрд долларов, операционный убыток составил 567 млн. Евгению интересно, как изменится это соотношение у OpenAI, если окупятся её вложения в собственное оборудование."
+            ]
+          },
+          {
+            "title": "31:45 · Зачем Google дорогая модель, если у неё уже есть дешёвая",
+            "paragraphs": [
+              "Спор о Claude Fable 5.2, GPT-6.2 Astra и Sol переходит к Gemini 4 Neon. Евгений говорит о положении покупателя, у которого Claude Code уже встроен в работу. Люди знают команды, настроили процессы и научились справляться с ошибками. Выход сопоставимой модели у другого поставщика сам по себе не окупает переезд. Алексею кажется, что Google стоило развивать преимущество в скорости и цене.",
+              "Я предлагаю начать с вопроса, который возникает у инженера до обсуждения цены. Способна ли модель вообще решить его самую трудную задачу? Для первой попытки он может включить максимальный режим рассуждения. Получив подходящий результат, он возьмёт более дешёвую модель для повторяющейся части работы. Если оба режима доступны в привычном инструменте, команде проще экспериментировать. Ей не приходится самой собирать систему переключения между поставщиками. Для компании с большой действующей кодовой базой поводом к переходу могли бы стать ещё и понятный учёт расходов, контроль данных и возможность внедрять агентов постепенно. Это наш мысленный пример предложения для корпоративного клиента.",
+              "Алексей заметил, что часть пользователей встретила GPT-6.2 прохладно. Они ждали скачка в возможностях, а выигрыш мог проявиться в цене уже знакомой задачи. В анонсе OpenAI есть конкретное сравнение. На FrontierCode 2.0 при максимальном усилии Sol отстала от Astra в пределах половины балла и обошлась примерно в пятую часть её стоимости. Для выбора рабочей модели Алексей предлагает попробовать Sol на собственных задачах."
+            ]
+          },
+          {
+            "title": "47:47 · Какие задачи модель теряет, когда думает дольше",
+            "paragraphs": [
+              "Я вспоминаю выпуск №49 Research Insights Made Simple «Когда агенту стоит подумать подольше?». Авторы взяли одни и те же задачи и для каждой посмотрели, при каких настройках модель её решила. Списки отличались. При увеличении усилия модель решала некоторые новые задачи и одновременно теряла часть прежних. Общий балл в таблице скрывает эту замену. Для команды потерянной может оказаться как раз та задача, которую она выполняет каждый день.",
+              "Можно ли спросить модель перед началом работы, сколько ей понадобится думать? В обсуждаемом эксперименте одного описания задачи для надёжного выбора оказалось недостаточно. Другой подход мы разбираем на примере маршрутизации запросов в Cursor. Там выбор можно опереть на реальные результаты похожих запросов и предпочтения пользователя по цене и качеству. Даже переключение между моделями имеет цену, если следующей придётся заново обработать контекст. Для внутренней проверки я бы сохранил результаты по каждой задаче, включая число попыток, и отдельно посмотрел, на что уходят дополнительные шаги после первого работающего решения.",
+              "Алексей замечает, что на низком усилии агент может слишком рано объявить работу законченной. Здесь помогают заранее записанные условия приёмки. У высокого усилия другая неприятность. На пилоте SWE-Bench Pro модель GPT-5.6-sol смотрела эталонное исправление в истории репозитория в 7 из 44 задач на low и в 33 из 44 на xhigh. Если такой ответ засчитать, команда перепутает способность найти готовый патч с умением исправить ошибку."
+            ]
+          },
+          {
+            "title": "56:12 · Что даёт модель, которую можно запустить у себя",
+            "paragraphs": [
+              "Алексей предлагает попробовать Inkling 2 Mini от Thinking Machines Lab. У неё 26,4 млрд параметров, а средний блок слоёв используется повторно. Алексея впечатлила скорость отклика, которую видели его знакомые на локальных машинах. Нас интересует другая нагрузка. Один чат уже помещается в память, но выдержит ли тот же ноутбук несколько агентов с разными историями диалога? В эфире мы такую проверку не проводили."
+            ]
+          },
+          {
+            "title": "58:14 · Кому достаются знания модели",
+            "paragraphs": [
+              "Отсюда мы переходим к дистилляции — обучению меньшей модели на ответах сильной. Я сравниваю положение лаборатории, которая оплатила исследования, с положением разработчика нового лекарства. Чтобы окупить разработку, ему нужно время, пока результат трудно воспроизвести. Та же лаборатория заинтересована в дистилляции внутри своей линейки: так она может предложить быструю, дешёвую модель для части задач. Евгений смотрит на вопрос со стороны тех, кто догоняет. Нехватка вычислений порой вынуждает искать удачное инженерное решение.",
+              "В одном мы расходимся. Я вижу экономический мотив защищать вложения в обучение. Алексей придаёт больший вес соперничеству США и Китая, Евгений ожидает, что ограничения подтолкнут догоняющие команды искать другие технические решения. По срокам релизов и отсутствию опубликованных тестов мы можем только предполагать, что произошло внутри конкретной лаборатории.",
+              "Алексей приводит пример того, как ограничения задевают обычного пользователя. Во время монтажа видео он попросил другой инструмент продолжить работу после исчерпания лимита и получил блокировку. О причине он мог судить только по ответу сервиса."
+            ]
+          },
+          {
+            "title": "1:12:17 · Как поделиться приложением, которое сделал для себя",
+            "paragraphs": [
+              "Евгений возвращает разговор к пользователю, которому нужен небольшой инструмент для себя или коллег. Артефакт Claude теперь можно установить на Mac или Windows. Он открывается в отдельном окне, а получатель может установить опубликованный артефакт через Claude. Для запуска нужны подключение к сети и вход в аккаунт. Порог распространения снизился, но остался вопрос доверия. Перед тем как дать такому приложению доступ к своим файлам, получателю стоит понять, от кого оно пришло и какие права запрашивает."
+            ]
+          },
+          {
+            "title": "1:13:55 · Что именно доказал Lean",
+            "paragraphs": [
+              "В эфире мы спрашиваем, что именно проверено в доказательстве гипотезы Римана. Левент Альпёге опубликовал формализацию, подготовленную с Claude. 21 ноября сообщества Lean и Mathlib подтвердили и соответствие формулировки гипотезе, и корректность доказательства. Первоначальная библиотека занимала около 17 млн строк. Компактную версию примерно в 76 тыс. строк опубликовал Люк Сернау с коллегами и Claude. Для читателя остаётся вопрос, который мы обсуждали в эфире. Как из проверенной машиной цепочки получить объяснение, позволяющее человеку понять идею доказательства?",
+              "Гипотеза утверждает, что у всех нетривиальных нулей дзета-функции Римана вещественная часть равна ½. Через эту связь можно точнее ограничить отклонение числа простых чисел от его приближённой оценки. Из результата не следует способ предсказать следующее простое число или эффективно разложить модуль RSA на множители."
+            ]
+          },
+          {
+            "title": "1:20:39 · От кода Signal к платёжному ядру",
+            "paragraphs": [
+              "Повод перейти от математики к коду дала работа Google DeepMind с libsignal. Исследователи скомпилировали Rust-код для AArch64 и проверили в Lean свойства машинного кода относительно спецификации протокола. Это важная для инженера деталь. Гарантия относится к конкретной сборке, оговорённым условиям и свойствам, которые команда сумела сформулировать.",
+              "Алексей переносит разговор на знакомую инженеру задачу. Для платёжного ядра, например, хотелось бы доказать, что одна операция не приведёт к двум списаниям. Такое свойство можно сформулировать достаточно точно, чтобы обсуждать, распространяется ли гарантия на реальную реализацию. Я вспоминаю алгоритмы консенсуса: записать доказательство и связать его с работающей программой долгое время было существенно труднее, чем написать сам алгоритм. Если агент возьмёт на себя часть этой работы, изменится и цена такой проверки."
+            ]
+          },
+          {
+            "title": "1:27:19 · Во что обошлась проверка пяти строк Rust",
+            "paragraphs": [
+              "Утилита Алексея проверяет память, использование файла подкачки и загрузку процессора на Mac перед запуском тяжёлой операции. По его замерам, после переноса с Python на Rust запрос к утилите ускорился примерно с 300 до 10 миллисекунд. Затем он дал GPT-6.2 Sol на уровне high другую задачу. Для функции из пяти строк Rust агент подготовил в Lean доказательство со вспомогательными леммами. По подсчёту Алексея, получилось около 500 строк и ушло примерно полтора часа.",
+              "В конце мы возвращаемся к тому, зачем пробовать такие вещи. Разработчик, который раньше не взялся бы за формальное доказательство из-за затрат времени, теперь может поставить небольшой эксперимент на своём коде. Алексей получил рабочий ориентир для следующей попытки, а мы — пример того, как оценить новую возможность по проделанной работе."
+            ]
+          }
+        ],
+        "takeaways": [
+          "Стоимость генерации уровня до релиза можно распределить между всеми игроками. Генерацию во время игры придётся оплачивать снова для каждого уникального продолжения.",
+          "Переход на новую модель должен оправдать затраты команды на перенос инструментов, настроек и привычных проверок.",
+          "Для выбора уровня рассуждения сравните результаты по каждой важной задаче. Рост общего балла может скрывать регрессии.",
+          "Проверка доказательства в Lean начинается с проверки формулировки. Ошибка при переводе исходной задачи на формальный язык меняет то, что в итоге доказано."
+        ],
+        "sources": [
+          {
+            "label": "Аудиозапись выпуска на Podster",
+            "url": "https://podster.fm/podcasts/3-aimigo/e/554758/ai-daydzhest-noyabrya-2026"
+          },
+          {
+            "label": "Видеозапись выпуска",
+            "url": "https://www.youtube.com/watch?v=cDAxdClGpEA"
+          },
+          {
+            "label": "3 AImigo S1E14 · Бюджет на токены — упоминание 04:44 (Podster)",
+            "url": "/ru/episodes/token-budgets/"
+          },
+          {
+            "label": "3 AImigo S1E12 · Октябрьский дайджест — упоминание 07:51 (Podster)",
+            "url": "/ru/episodes/october-2026-ai-digest/"
+          },
+          {
+            "label": "Research Insights Made Simple №49 · Когда агенту стоит подумать подольше? — упоминание 47:47 (Podster)",
+            "url": "https://polomodov.tech/research-insights/reasoning-effort-economics/"
+          },
+          {
+            "label": "Слайды к разбору исследования об уровне усилия рассуждения",
+            "url": "https://polomodov.tech/2026-11-14-reasoning-effort-economics/"
+          }
+        ]
+      }
+    },
+    "covers": {
+      "en": "/covers/november-2026-ai-digest-en.webp",
+      "ru": "/covers/november-2026-ai-digest-ru.webp"
+    },
+    "participants": [
+      {
+        "name": {
+          "en": "Alexander Polomodov",
+          "ru": "Александр Поломодов"
+        },
+        "role": {
+          "en": "Co-host",
+          "ru": "Соведущий"
+        },
+        "url": "https://polomodov.tech/"
+      },
+      {
+        "name": {
+          "en": "Evgeny Sergeev",
+          "ru": "Евгений Сергеев"
+        },
+        "role": {
+          "en": "Co-host · Head of AI Platform at Flo Health",
+          "ru": "Соведущий · руководитель AI-платформы Flo Health"
+        },
+        "url": "https://www.linkedin.com/in/esergueev/"
+      },
+      {
+        "name": {
+          "en": "Aleksey Litvinov",
+          "ru": "Алексей Литвинов"
+        },
+        "role": {
+          "en": "Moderator for this episode",
+          "ru": "Ведущий выпуска"
+        },
+        "url": "https://alekseilitvinau.com/"
+      }
+    ],
+    "materials": [
+      {
+        "label": {
+          "en": "Slides for the longread: The agent harness as a supply chain",
+          "ru": "Слайды к лонгриду «Обвязка агента как цепочка поставки»"
+        },
+        "url": {
+          "en": "https://polomodov.tech/en/2026-11-30-ai-digest-slides/",
+          "ru": "https://polomodov.tech/2026-11-30-ai-digest-slides/"
+        }
+      }
+    ],
+    "publication": {
+      "reviewedAt": "2026-12-01T12:00:50.128Z",
+      "contentSha256": "b64bce6a74041e4446a337cdd21c13729dea8ac86061313cef996613959abfd6",
+      "sourceKind": "transcript",
+      "sourceSha256": "d6c9d46b588692ef860534ebf19341fa21a856519793a0c6439f95ea9ee7d8c3"
+    }
+  },
+  "recordingSource": {
+    "kind": "transcript",
+    "path": ".private/transcripts/november-2026-ai-digest.txt"
+  }
+}

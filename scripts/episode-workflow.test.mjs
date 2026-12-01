@@ -15,16 +15,29 @@ const rootUrl = new URL('../', import.meta.url);
 async function fixture(t) {
   const root = await mkdtemp(join(tmpdir(), 'aimigo-workflow-'));
   t.after(() => rm(root, { recursive: true, force: true }));
-  await cp(new URL('content', rootUrl), join(root, 'content'), { recursive: true });
-  // Exercise a new release even after the real episode has been published.
-  const file = join(root, 'content/podcast.json');
-  const registry = await readJson(file);
-  registry.episodes = registry.episodes.filter((episode) => episode.slug !== slug);
-  const topic = registry.map.nodes.find((node) => node.id === params.topic);
-  delete topic.episodeId;
-  topic.kind = 'planned';
-  topic.status = 'next';
-  await writeFile(file, JSON.stringify(registry, null, 2) + '\n');
+  const prepFile = `content/prep/${slug}.json`;
+  await mkdir(join(root, 'content/prep'), { recursive: true });
+  await cp(new URL(prepFile, rootUrl), join(root, prepFile));
+  // Reproduce S1E13's preparation with a single prior release in the catalog.
+  const catalog = await readJson(new URL('content/podcast.json', rootUrl));
+  const previous = catalog.episodes.find((episode) => episode.season === 1 && episode.number === 12);
+  const { id, date, duration, durationIso, title, intro, topics, media, summary, originalPath } = previous;
+  const topic = catalog.map.nodes.find((node) => node.id === params.topic);
+  const previousTopic = catalog.map.nodes.find((node) => node.episodeId === id);
+  const registry = {
+    episodes: [{
+      id, slug: previous.slug, season: 1, number: 12, date, duration, durationIso,
+      title, intro, topics, media, summary, originalPath,
+    }],
+    map: {
+      asOf: date, clusters: catalog.map.clusters, edges: [],
+      nodes: [previousTopic, {
+        id: topic.id, cluster: topic.cluster, label: topic.label, title: topic.title,
+        summary: topic.summary, kind: 'planned', status: 'next',
+      }],
+    },
+  };
+  await save(registryPath(root), registry);
   await mkdir(join(root, 'public/covers'), { recursive: true });
   return root;
 }
@@ -63,7 +76,7 @@ test('public prep supports native sources and sections without a polomodov depen
   await save(file, prep); await publishPrep(root, { slug });
   await validateContent(root);
   assert.deepEqual(await readJson(join(root, 'content/prep', slug + '.json')), prep);
-  assert.equal((await readJson(registryPath(root))).episodes.length, 12);
+  assert.equal((await readJson(registryPath(root))).episodes.length, 1);
   await publishPrep(root, { slug });
 });
 
@@ -81,7 +94,7 @@ test('release atomically registers episode and topic; repeat and reviewed update
   await assert.rejects(publish(root, { slug }), /--reviewed/);
   await publish(root, { slug, reviewed: true });
   const result = await validateContent(root); const episode = result.episodes.find((e) => e.slug === slug);
-  assert.equal(result.episodes.length, 13); assert.equal(result.map.nodes.find((n) => n.id === 't1').episodeId, episode.id);
+  assert.equal(result.episodes.length, 2); assert.equal(result.map.nodes.find((n) => n.id === 't1').episodeId, episode.id);
   assert.equal(result.map.nodes.filter((n) => n.episodeId === episode.id).length, 1);
   assert.equal(episode.publication.contentSha256, episodeHash(episode));
   assert.match(episode.publication.sourceSha256, /^[a-f0-9]{64}$/);
@@ -90,7 +103,7 @@ test('release atomically registers episode and topic; repeat and reviewed update
   await publish(root, { slug, reviewed: true }); assert.equal(await readFile(registryPath(root), 'utf8'), bytes);
   const draft = await readJson(draftPath(root)); draft.episode.title.en += ' — updated'; await save(draftPath(root), draft);
   await publish(root, { slug, reviewed: true });
-  const updated = await validateContent(root); assert.equal(updated.episodes.length, 13);
+  const updated = await validateContent(root); assert.equal(updated.episodes.length, 2);
   assert.equal(updated.episodes.find((e) => e.slug === slug).title.en, draft.episode.title.en);
 });
 
@@ -103,7 +116,7 @@ test('failed or fabricated releases leave registry unchanged', async (t) => {
     ['missing local source', (d) => { d.recordingSource.path = '.private/transcripts/missing.txt'; }, /ENOENT/],
     ['public source path', (d) => { d.recordingSource.path = 'README.md'; }, /\.private/],
     ['duplicate number', (d) => { d.episode.number = 12; }, /already belongs/],
-    ['wrong topic', (d) => { d.topic = 'e1'; }, /another episode/],
+    ['wrong topic', (d) => { d.topic = 'e12'; }, /another episode/],
     ['missing cover', (d) => { d.episode.covers = { en: '/covers/missing.jpg', ru: '/covers/missing.jpg' }; }, /ENOENT/],
   ];
   for (const [name, mutate, error] of mutations) await t.test(name, async (t) => {
