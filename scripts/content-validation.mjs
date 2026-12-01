@@ -34,6 +34,10 @@ function link(value, path) {
   requireText(value, path);
   return value.startsWith('/') ? localPath(value, path) : https(value, path);
 }
+function coverPath(value, path) {
+  localPath(value, path);
+  assert.match(value, /^\/covers\/[a-zA-Z0-9_./-]+\.(?:png|jpe?g|webp)$/, path);
+}
 function materialLinks(items, path) {
   list(items, path, 0);
   items.forEach((item, i) => { localized(item.label, `${path}[${i}].label`); localized(item.url, `${path}[${i}].url`, link); });
@@ -76,7 +80,7 @@ export function validateEpisode(episode, { day = today(), release = true } = {})
   else assert.ok(episode.originalPath, `${path}: a native release needs a bilingual transcript-based summary`);
   for (const field of ['originalPath', 'deckPath', 'longreadPath']) if (episode[field]) localPath(episode[field], `${path}.${field}`);
   if (episode.materials) materialLinks(episode.materials, `${path}.materials`);
-  if (episode.covers) localized(episode.covers, `${path}.covers`, (value, label) => { localPath(value, label); assert.match(value, /^\/covers\/[a-zA-Z0-9_./-]+\.(?:png|jpe?g|webp)$/, label); });
+  if (episode.covers) localized(episode.covers, `${path}.covers`, coverPath);
   if (episode.participants) {
     list(episode.participants, `${path}.participants`);
     for (const person of episode.participants) { localized(person.name, 'participant.name'); localized(person.role, 'participant.role'); if (person.url) https(person.url, 'participant.url'); }
@@ -129,6 +133,10 @@ export function validatePrep(prep, data) {
   assert.ok(data.map.nodes.some((node) => node.id === prep.topic), `${prep.slug}: unknown map topic`);
   if (prep.source) localPath(prep.source, 'prep.source');
   if (prep.sources) materialLinks(prep.sources, 'prep.sources');
+  if (prep.covers !== undefined) {
+    localized(prep.covers, `${prep.slug}.covers`, coverPath);
+    assert.equal(Object.keys(prep.covers).length, languages.length, `${prep.slug}.covers: expected English and Russian covers`);
+  }
   if (prep.youtubeLiveUrl !== undefined) recording({ platform: 'youtube', url: prep.youtubeLiveUrl });
   for (const lang of languages) {
     const copy = prep[lang];
@@ -139,8 +147,8 @@ export function validatePrep(prep, data) {
   assert.equal(prep.en.questions.length, prep.ru.questions.length, 'Preparation questions must correspond across languages');
   assert.equal(prep.en.sections?.length ?? 0, prep.ru.sections?.length ?? 0, 'Preparation sections must correspond across languages');
 }
-export async function validateCoverFiles(episode, root) {
-  for (const file of Object.values(episode.covers ?? {})) {
+export async function validateCoverFiles({ covers }, root) {
+  for (const file of Object.values(covers ?? {})) {
     const path = resolve(root, 'public', file.slice(1));
     assert.ok((await stat(path)).isFile(), `Missing cover: ${file}`);
     const bytes = await readFile(path);
@@ -159,6 +167,7 @@ export async function validateContent(root) {
   for (const file of (await readdir(join(root, 'content/prep'))).filter((name) => name.endsWith('.json'))) {
     const prep = await readJson(join(root, 'content/prep', file));
     assert.equal(file, `${prep.slug}.json`, 'Prep filename must match its slug'); validatePrep(prep, data);
+    await validateCoverFiles(prep, root);
     assert.ok(!topics.has(prep.topic), `Duplicate prep for topic: ${prep.topic}`); topics.add(prep.topic);
   }
   return data;

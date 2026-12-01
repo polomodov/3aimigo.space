@@ -84,6 +84,35 @@ test('public prep supports native sources and sections without a polomodov depen
   await publishPrep(root, { slug });
 });
 
+test('prep covers are checked on publication and when validating published content', async (t) => {
+  const root = await fixture(t);
+  await prepare(root, params);
+  const draftFile = join(root, 'production/episodes', slug, 'prep.json');
+  const publicFile = join(root, 'content/prep', slug + '.json');
+  const before = await readJson(publicFile);
+  const prep = await readJson(draftFile);
+  prep.covers = { en: '/covers/brief-en.webp' };
+  await save(draftFile, prep);
+  await assert.rejects(publishPrep(root, { slug }), /covers\.ru/);
+
+  const artwork = new URL('public/cover.webp', rootUrl);
+  await cp(artwork, join(root, 'public/covers/brief-en.webp'));
+  prep.covers.ru = '/covers/brief-ru.webp';
+  await save(draftFile, prep);
+  await assert.rejects(publishPrep(root, { slug }), /ENOENT/);
+  const russianFile = join(root, 'public/covers/brief-ru.webp');
+  await writeFile(russianFile, 'Invalid image bytes. '.repeat(20));
+  await assert.rejects(publishPrep(root, { slug }), /unsupported image format/);
+  assert.deepEqual(await readJson(publicFile), before);
+
+  await cp(artwork, russianFile);
+  await publishPrep(root, { slug });
+  assert.deepEqual((await readJson(publicFile)).covers, prep.covers);
+  await validateContent(root);
+  await rm(russianFile);
+  await assert.rejects(validateContent(root), /ENOENT/);
+});
+
 test('a stale public prep cannot be overwritten by an old draft', async (t) => {
   const root = await fixture(t); await prepare(root, params);
   const file = join(root, 'content/prep', slug + '.json');

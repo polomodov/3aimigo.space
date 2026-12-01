@@ -103,6 +103,7 @@ export async function publishPrep(root, { slug }) {
     const prep = await readJson(join(path, 'prep.json'));
     assert.equal(prep.slug, slug, 'Prep slug must match its draft'); assert.equal(prep.topic, draft.topic, 'Prep topic must match its draft');
     validatePrep(prep, registry);
+    await validateCoverFiles(prep, root);
     const output = join(root, 'content/prep', `${slug}.json`);
     for (const file of (await readdir(join(root, 'content/prep'))).filter((name) => name.endsWith('.json') && name !== `${slug}.json`)) {
       assert.notEqual((await readJson(join(root, 'content/prep', file))).topic, prep.topic, 'Another prep brief already owns this topic');
