@@ -135,7 +135,7 @@ and deliberately reapply the intended edits. Do not force an old hash to match.
 A missing source or incomplete summary is a reason to keep preparing, not to
 bypass the check with placeholder text.
 
-For a future episode such as S1E13, an empty recording/date/summary is intentional.
+For a future episode, an empty recording/date/summary is intentional.
 Its release-readiness check should fail until recording and editorial work are
 complete; a ready preparation brief can still be published independently.
 

@@ -22,7 +22,7 @@ React, TypeScript and Vite generate static HTML for every route and locale. Epis
 
 ## Prepare and publish episodes
 
-Start with the [episode workflow](docs/episode-workflow.md) and [editorial archive](docs/README.md). The [S1E13 working package](production/episodes/agent-development-infrastructure/) is already prepared, with its real public brief and references to the migrated infrastructure research. It remains an unreleased draft.
+Start with the [episode workflow](docs/episode-workflow.md) and [editorial archive](docs/README.md). The [S1E13 working package](production/episodes/agent-development-infrastructure/) shows how a published episode connects to its preparation brief and research. The November releases cover [token budgets](production/episodes/token-budgets/episode.json) and the [monthly AI digest](production/episodes/november-2026-ai-digest/episode.json).
 
 ```sh
 # Create a new package using a free topic from content/podcast.json.
