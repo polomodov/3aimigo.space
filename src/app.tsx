@@ -114,6 +114,12 @@ function EpisodeCard({ episode, lang, heading: Title = 'h3' }: { episode: Episod
   </article>;
 }
 
+function PrepCover({ prep, lang, lazy }: { prep: Prep; lang: Lang; lazy?: boolean }) {
+  if (!prep.covers) return null;
+  return <img className="prep-cover" src={asset(prep.covers[lang])} alt=""
+    width={1280} height={720} loading={lazy ? 'lazy' : undefined} />;
+}
+
 function Home({ lang }: { lang: Lang }) {
   const t = labels[lang];
   const nextPrep = preps.find((prep) => !prepEpisode(prep));
@@ -133,6 +139,7 @@ function Home({ lang }: { lang: Lang }) {
       <div className="card-grid">{episodes.slice(0, 3).map((episode) => <EpisodeCard key={episode.id} episode={episode} lang={lang} />)}</div>
     </section>
     {nextPrep && <section className="section panel feature">
+      <PrepCover prep={nextPrep} lang={lang} lazy />
       <div><p className="kicker warm">{t.next}</p><h2>{nextPrep[lang].title}</h2><p>{nextPrep[lang].description}</p></div>
       <div className="actions">
         {nextPrep.youtubeLiveUrl && <Button href={nextPrep.youtubeLiveUrl} primary>{t.watchLive} ↗</Button>}
@@ -264,7 +271,9 @@ function PrepPage({ prep, lang }: { prep: Prep; lang: Lang }) {
   const episode = prepEpisode(prep);
   return <div className="reading">
     <a className="back text-link" href={pathFor(lang, 'prep')}>← {t.prep}</a>
-    <Heading kicker={`3 AImigo · ${t.prep}`} title={p.title} lead={p.intro}>
+    <Heading kicker={`3 AImigo · ${t.prep}`} title={p.title}>
+      <PrepCover prep={prep} lang={lang} />
+      <p className="lede">{p.intro}</p>
       <p className={'kicker ' + (episode ? 'signal' : 'warm')}>{episode ? t.released : t.next}</p>
       {!episode && prep.youtubeLiveUrl && <Button href={prep.youtubeLiveUrl} primary>{t.watchLive} ↗</Button>}
     </Heading>
@@ -293,6 +302,7 @@ export function page(lang: Lang, route: string) {
   const result = (title: string, description: string, body: ReactNode, episode?: Episode) => ({
     title: title ? title + ' · 3 AImigo' : '3 AImigo',
     description,
+    cover: episode?.covers?.[lang] ?? prep?.covers?.[lang],
     element: <Layout lang={lang} route={route}>{body}</Layout>,
     episode,
   });

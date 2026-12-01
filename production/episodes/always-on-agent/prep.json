@@ -71,5 +71,9 @@
       }
     }
   ],
-  "youtubeLiveUrl": "https://www.youtube.com/watch?v=5HvmC_h8API"
+  "youtubeLiveUrl": "https://www.youtube.com/watch?v=5HvmC_h8API",
+  "covers": {
+    "en": "/covers/always-on-agent-en.webp",
+    "ru": "/covers/always-on-agent-ru.webp"
+  }
 }

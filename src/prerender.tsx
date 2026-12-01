@@ -20,7 +20,7 @@ const write = async (file: string, content: string) => {
 for (const lang of languages) {
   for (const route of [...routes, '404']) {
     const current = page(lang, route);
-    const cover = asset(current.episode?.covers?.[lang] ?? 'cover.webp');
+    const cover = asset(current.cover ?? 'cover.webp');
     const schema = current.episode ? {
       '@context': 'https://schema.org',
       '@type': 'PodcastEpisode',

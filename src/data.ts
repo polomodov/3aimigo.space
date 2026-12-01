@@ -39,6 +39,7 @@ export type TopicMapData = {
 };
 export type Prep = {
   slug: string; topic: string; source?: string; sources?: MaterialLink[]; youtubeLiveUrl?: string;
+  covers?: Localized<string>;
 } & Localized<{
   title: string; description: string; intro: string; questions: string[]; sections?: Section[];
 }>;

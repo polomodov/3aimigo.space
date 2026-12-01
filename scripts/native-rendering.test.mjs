@@ -21,6 +21,7 @@ test('native releases render bilingual materials and retain the completed prepar
     const prep = {
       slug: 'native-rendering-fixture', topic: 'native-rendering-fixture',
       youtubeLiveUrl: 'https://www.youtube.com/live/abcdefghijk',
+      covers: { en: '/covers/prep-en.webp', ru: '/covers/prep-ru.webp' },
       sources: [{ label: { en: 'Fixture source', ru: 'Источник' }, url: { en: '/materials/', ru: '/ru/materials/' } }],
       en: { title: 'Native prep fixture', description: 'Fixture description', intro: 'Fixture introduction', sections: [{ title: 'Native section', paragraphs: ['Native paragraph'] }], questions: ['Fixture question?'] },
       ru: { title: 'Подготовка тестового выпуска', description: 'Описание', intro: 'Введение', sections: [{ title: 'Раздел', paragraphs: ['Абзац'] }], questions: ['Вопрос?'] },
@@ -55,7 +56,9 @@ test('native releases render bilingual materials and retain the completed prepar
       for (const [lang, label] of [['en', 'Watch live on YouTube'], ['ru', 'Эфир на YouTube']]) {
         for (const route of ['', `prep/${prep.slug}`]) {
           assert.ok(html(lang, route).includes(`href="${prep.youtubeLiveUrl}" class="button primary">${label}`));
+          assert.ok(html(lang, route).includes(`src="/preview/covers/prep-${lang}.webp"`));
         }
+        assert.equal(page(lang, `prep/${prep.slug}`).cover, prep.covers[lang]);
       }
     });
 
