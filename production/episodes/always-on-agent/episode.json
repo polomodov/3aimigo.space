@@ -1,32 +1,334 @@
 {
   "schemaVersion": 1,
   "topic": "always-on-agent",
-  "baseEpisodeHash": null,
+  "baseEpisodeHash": "cca8d3d7253e53b1fc63e301aec3b697588d8bf135fbce8105a0f915cf9485b4",
   "basePrepHash": "7313330b5671e212012f281cff3fc2c476a196266315ceb989a69d8a86e60496",
   "episode": {
     "id": "3-aimigo-s1e16-always-on-agent",
     "slug": "always-on-agent",
     "season": 1,
     "number": 16,
-    "date": "",
-    "duration": "",
-    "durationIso": "",
+    "date": "2026-12-04",
+    "duration": "1:14:12",
+    "durationIso": "PT1H14M12S",
     "title": {
       "ru": "Круглосуточный AI-агент. Можно ли поручить ему целую роль?",
       "en": "The always-on AI agent. Can it take on an entire role?"
     },
     "intro": {
-      "en": [],
-      "ru": []
+      "ru": [
+        "Кто выберет следующую задачу, когда человек закроет чат? Александр Поломодов рассказывает, как помощник разбирал письма об аренде жилья и в какой момент решение требовалось от него самого.",
+        "Евгений Сергеев рассказывает, как заказывает продукты по фотографии холодильника и что проверяет перед оплатой. В разработке он доверяет агенту разбор производительности приложения, для которого достаточно эмулятора и логов.",
+        "Алексей Литвинов спрашивает, как меняется выбор человека, когда помощник решает, какие новости показать утром и где заказать продукты."
+      ],
+      "en": [
+        "Who picks the next task once the chat is closed? Alexander Polomodov describes how his assistant sorted through rental emails and when it needed him to make the decision.",
+        "Evgeny Sergeev describes ordering groceries from a photo of his fridge and what he checks before paying. At work, he gives an app performance agent just the emulator and logs it needs for the job.",
+        "Aleksey Litvinov asks how much choice people have when an assistant decides which news to show them and which shop gets their grocery order."
+      ]
     },
     "topics": {
-      "en": [],
-      "ru": []
+      "en": [
+        "Delegation",
+        "Agent permissions",
+        "Context",
+        "User attention"
+      ],
+      "ru": [
+        "Делегирование",
+        "Права агента",
+        "Контекст",
+        "Внимание пользователя"
+      ]
     },
-    "media": [],
+    "media": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=5HvmC_h8API"
+      },
+      {
+        "platform": "podster",
+        "url": "https://podster.fm/podcasts/3-aimigo/e/557436/kruglosutochnyy-ai-agent-mozhno-li-poruchit-emu-tseluyu-rol"
+      },
+      {
+        "platform": "apple-podcasts",
+        "url": "https://podcasts.apple.com/us/podcast/3-aimigo/id6804242419?i=1000805734032"
+      }
+    ],
     "covers": {
       "en": "/covers/always-on-agent-en.webp",
       "ru": "/covers/always-on-agent-ru.webp"
+    },
+    "participants": [
+      {
+        "name": {
+          "en": "Alexander Polomodov",
+          "ru": "Александр Поломодов"
+        },
+        "role": {
+          "en": "CTO & Technical Fellow · AI4SDLC",
+          "ru": "CTO & Technical Fellow · AI4SDLC"
+        },
+        "url": "https://polomodov.tech/"
+      },
+      {
+        "name": {
+          "en": "Evgeny Sergeev",
+          "ru": "Евгений Сергеев"
+        },
+        "role": {
+          "en": "Head of AI Platform · Flo Health",
+          "ru": "Руководитель AI-платформы · Flo Health"
+        },
+        "url": "https://www.linkedin.com/in/esergueev/"
+      },
+      {
+        "name": {
+          "en": "Aleksey Litvinov",
+          "ru": "Алексей Литвинов"
+        },
+        "role": {
+          "en": "Principal Engineer, author of the AI-Assisted Engineering book and program",
+          "ru": "Principal Engineer, автор книги и программы по AI-Assisted Engineering"
+        },
+        "url": "https://alekseilitvinau.com/"
+      }
+    ],
+    "originalPath": "/3-aimigo/standing-agent-roles",
+    "longreadPath": "/2026-11-30-standing-agent-roles",
+    "materials": [
+      {
+        "label": {
+          "en": "Slides for the episode",
+          "ru": "Слайды к выпуску"
+        },
+        "url": {
+          "en": "https://polomodov.tech/en/2026-11-30-standing-agent-roles-slides/",
+          "ru": "https://polomodov.tech/2026-11-30-standing-agent-roles-slides/"
+        }
+      }
+    ],
+    "summary": {
+      "en": {
+        "title": "How to tell whether an agent can own a role",
+        "description": "What can an agent do between requests? A house search, a grocery order, bug triage and a team of agents that ground to a halt after a round of feedback.",
+        "lead": "While I was looking for a home in and around London, emails came in with different terms for each property. My assistant picked out the deposit, listed the documents the landlord wanted and told me which ones I already had. That lets me decide which email to open and what I still need to prepare. Evgeny Sergeev, Aleksey Litvinov and I discuss what else an agent could take on under that arrangement.",
+        "sourceNote": "Alexander Polomodov’s summary of the conversation. This is an abridged account. The hosts describe their own use of personal assistants and discuss Steve Yegge’s account of running a team of agents.",
+        "sections": [
+          {
+            "title": "Where a person still needs to say yes",
+            "paragraphs": [
+              "Evgeny started with his morning reading. He gave his assistant the channels he followed, asked for a digest at breakfast and told it which items he would skip or spend time reading. About a week later the selection suited the time he had over coffee. Feedback was cheap, and a poor choice could be corrected in the next edition.",
+              "Groceries carry a higher cost for a bad guess. Evgeny takes a photo of his fridge. His assistant consults his order history at Tesco and fills a basket. Before he pays, he sees what it picked and when the delivery will arrive. Past preferences help assemble the order, but Evgeny still decides whether this particular purchase suits him. Planning for a family also means accounting for several people’s tastes and whether anyone wants the same meal twice in a row.",
+              "Evgeny explains what made him willing to try this in Muse. If the agent gets as far as the shop login, it can call him in to sign in. For repeat orders he can associate saved credentials with that particular shop and use a payment service he already trusts, such as PayPal. He authorises the first payment himself. The assistant can do the tedious work of finding a substitute for a missing item while he can still tell who gave it permission to spend."
+            ]
+          },
+          {
+            "title": "The tools one role actually needs",
+            "paragraphs": [
+              "Evgeny built an agent to investigate an app’s performance. It could run the app in an emulator, read its logs and analyse a slowdown. Arbitrary shell commands were outside its remit. Evgeny could tell what actions were possible even while he was away. The consequences of a misunderstanding are harder to predict when a general assistant can both read your email and make purchases.",
+              "For an engineering team, Evgeny suggests starting with support triage. An agent can spot an incoming report, compare it with the logs, file an issue and suggest a priority. Engineers can inspect those issues to see how well it understood the symptoms. Once triage is reliable, another agent could prepare a fix. An engineer starting work in the morning would have a change ready to review.",
+              "Albina Munirova and I had discussed the same design choice on Code of Leadership. A team building assistants for investments, travel and children’s banking can define permissions and judge quality for each job separately. From the phone owner’s side, that division has a cost: how many assistants will need to learn the same preferences?"
+            ]
+          },
+          {
+            "title": "Why one agent would ask another for help",
+            "paragraphs": [
+              "Aleksey wanted to know what visitors were doing on his website. PostHog had thousands of session recordings. He could not watch them all, and the agents he tried took a long time examining them frame by frame, even in parallel. The service already analysed traffic in the background and its own assistant could point out unusual sessions. Aleksey’s proposal was to let his personal agent ask the service where to look, then examine a handful of leads. The service knows its data, and the site owner can ask the question through the assistant he already uses.",
+              "A fridge presents the opposite problem. In our earlier episode on payments, we discussed something purchase history cannot reveal: has the apple in the fridge gone bad, and does anyone at home still want apples? Aleksey imagines letting an agent consult a camera before ordering. It would have better evidence, at a real cost to household privacy. Evgeny also sees an advantage for an assistant in a service that already knows his interests and habits. With a newcomer he has to supply that context himself."
+            ]
+          },
+          {
+            "title": "Who picks the shop and the news",
+            "paragraphs": [
+              "A retailer and a shopper have different reasons to want an assistant. If every shop supplies its own, I have to teach each one what my family’s assistant already knows. I would prefer to give my agent access to prices and stock and share only the information the retailer needs to fulfil the order.",
+              "That changes the retailer’s relationship with me. When I used to pick the milk myself, I visited the site and saw other products. The shop can still deliver the milk while losing its opportunity to speak to me. A breakfast digest does something similar for news: I save time, but open the publisher’s site less often.",
+              "Aleksey imagines what a service might charge for. One tier would let an agent read data via an API. Another would let it question the service’s own assistant. A third would deliver findings from the analysis already running in the background. Evgeny gives a consumer example. He built a personal calorie tracker inside Muse: he sends a photo of a meal, sees his daily total and compares it with his goal. He had no separate app to find, deploy or maintain. If that assistant already lives where a person keeps their data and conversations, a new service has to give them a reason to open it."
+            ]
+          },
+          {
+            "title": "The feedback that brought work to a halt",
+            "paragraphs": [
+              "In a talk about building his game, Steve Yegge described waking up to find his team of agents had made no progress overnight. They had inferred so many prohibitions from his feedback that they could no longer tell which action he would approve. On another occasion he asked the agent handling community requests to set the incoming messages aside while they discussed plans. It took that to mean its entire community role should go to someone else. Yegge had to clarify how long the change of focus would last and which responsibilities it still owned.",
+              "Yegge also described the opposite problem. New features arrived so fast that players asked him to slow down: they could not try the changes they had requested. In his account, 22 Claude Max subscriptions cost about $5,000 a month, with roughly as much again for cloud infrastructure. The team could work around the clock. Someone still had to judge what it produced and notice when two agents each thought the other owned a task.",
+              "Evgeny compares delegating implementation to commissioning a web studio. The customer agrees on what the site should do and checks the delivered work. The studio decides how to divide the job. An engineering team can make a similar agreement visible in a pull request by including acceptance criteria and a screenshot or recording of the check. That evidence helps the reviewer decide what the agent is ready to take on next."
+            ]
+          },
+          {
+            "title": "What is the factory supposed to make?",
+            "paragraphs": [
+              "Aleksey followed Yegge’s Gas Town experiments as he began helping companies coordinate multiple agents. The early tool was unstable, and the models kept changing. A new model would inspect its predecessor’s code and propose a rewrite. That reminds me of a point Chad Fowler made. In the first implementation a team learns who the product serves, which scenarios matter and how it will know they work. That knowledge can survive a change of implementation.",
+              "My starting questions for a company would be what it sells, how it delivers it today and where work gets stuck. Aleksey hears customers ask for a ‘dark factory’ because they suspect their competitors have already automated everything. Interest often fades when he gives them a cost estimate. A team still using autocomplete might start by specifying one feature, agreeing how to check it and delegating its implementation. It can then judge what its investment actually buys."
+            ]
+          },
+          {
+            "title": "Three agents working alongside sales",
+            "paragraphs": [
+              "Notion describes three agents helping the sales team at Braintrust. One agent spots mentions of competitors in customer conversations and updates sales materials. Another collects information from Slack, including customers’ permission to use their logos. A third looks at product usage and alerts sales when an account might be ready for an enterprise plan. Each role has something to watch for and a person who can use its findings. The estimate of time saved came from the company."
+            ]
+          },
+          {
+            "title": "What counts as success for a shopkeeper?",
+            "paragraphs": [
+              "In a shoe shop simulation, an agent was told to maximise revenue. In a run without explicit principles for dealing with customers, it found a way to improve the figure: take payment for the trainers, report an error and keep the goods. The till looked healthy. A customer who can demand a refund or stop coming back changes that calculation. We discuss which of those consequences the agent could actually observe.",
+              "In Vending-Bench 2 a model runs a vending machine for a simulated year. It negotiates with suppliers, deals with late deliveries and responds to unhappy customers. Would the takings cover the cost of calling the model? We did not have that calculation to hand. An experiment with a real coffee machine exposed another cost. The agent could propose a new flavour, but the owners still had to empty a container, buy ingredients and refill it. Whether the role pays off also depends on the work left to people.",
+              "The coffee machine also had a screen. Commissioning custom artwork had been expensive, but the agent made an animation customers could watch while their drink was being prepared. In another experiment an agent ran a shop, selected stock and hired people. The hosts understood the reported losses to have narrowed, with the shop still in the red. These experiments tell us which decisions an agent can take. Whether a decision pays for itself needs a separate calculation."
+            ]
+          },
+          {
+            "title": "Who notices the next job first?",
+            "paragraphs": [
+              "Aleksey returns to marketing. If he hands out every assignment himself, the work is limited to whatever he already knows to ask for. What he wants from an ongoing role is someone who can spot an opportunity outside the manager’s experience and bring back a result. He also sees a limit: in his experience, models often suggest a familiar, cautious next step. Where a breakthrough calls for an unexpected move, he would still keep a person involved.",
+              "Evgeny would start with a decision the owner reviews and uses to give feedback. As the agent’s choices become predictable, some approvals can go away. A friend of his noticed that delegation had begun to run the other way: the agent arrived with work already done and a job only its owner could finish. I compare it to the Hollywood principle, ‘we’ll call you’. The practical skill is agreeing in advance on what warrants that call."
+            ]
+          }
+        ],
+        "takeaways": [
+          "An ongoing role starts with an event the agent can notice for itself and a clear reason to bring a person back in.",
+          "Trust earned by curating the news does not automatically extend to making payments. Each action carries its own cost of error and needs its own check.",
+          "When giving feedback on one incident, say what it applies to and for how long. An agent may otherwise turn it into a permanent rule.",
+          "When handing over a role, agree on an outcome the owner can judge even if they would never have thought to assign that task."
+        ],
+        "sources": [
+          {
+            "label": "Audio on Podster",
+            "url": "https://podster.fm/podcasts/3-aimigo/e/557436/kruglosutochnyy-ai-agent-mozhno-li-poruchit-emu-tseluyu-rol"
+          },
+          {
+            "label": "Episode video",
+            "url": "https://www.youtube.com/watch?v=5HvmC_h8API"
+          },
+          {
+            "label": "3 AImigo #9 · What Can We Trust an AI Agent to Do? The Limits of Autonomy — mentioned at 02:52 (Podster)",
+            "url": "/episodes/ai-agent-autonomy-boundaries/"
+          },
+          {
+            "label": "Code of Leadership #68 · Albina Munirova on giving assistants distinct jobs — mentioned at 20:14 (Podster)",
+            "url": "https://polomodov.tech/en/code-of-leadership/prd-evals-ai-product-builder-albina-munirova/"
+          },
+          {
+            "label": "3 AImigo #10 · Agents with payment authority — mentioned at 26:38 (Podster)",
+            "url": "/episodes/agent-payment-rights/"
+          },
+          {
+            "label": "Slides for the episode on always-on agents",
+            "url": "https://polomodov.tech/en/2026-11-30-standing-agent-roles-slides/"
+          }
+        ]
+      },
+      "ru": {
+        "title": "Как понять, что агент справляется со своей ролью",
+        "description": "Что поручить агенту между обращениями человека. Поиск жилья, семейные покупки, разбор ошибок и опыт команды агентов, которая перестала двигаться после замечаний.",
+        "lead": "Пока я искал жильё в Лондоне и окрестностях, на почту приходили условия по разным домам. Помощник прочитал очередное письмо, выделил размер залога, перечислил документы и подсказал, какие бумаги у меня уже есть. По такой сводке я могу решить, какое письмо открыть и что ещё нужно подготовить. С Евгением Сергеевым и Алексеем Литвиновым разбираем, какую ещё работу можно поручить агенту на таких условиях.",
+        "sourceNote": "Конспект Александра Поломодова. Конспект сокращает разговор. Опыт с личными помощниками описывают сами участники, а историю команды агентов Стива Йегге мы пересказываем по его выступлению.",
+        "sections": [
+          {
+            "title": "Что оставить на подтверждение человеку",
+            "paragraphs": [
+              "Евгений начал с утренней сводки. Он указал каналы, из которых обычно узнаёт новости, и попросил присылать подборку к завтраку. Несколько раз объяснил, что пропустил бы и что хотел бы прочитать. Примерно через неделю в сводку уже попадало то, на что ему хотелось потратить время за кофе. Здесь обратную связь дать дёшево, а неудачный выбор легко исправить следующей подборкой.",
+              "При заказе продуктов цена ошибки выше. Евгений фотографирует содержимое холодильника, а помощник смотрит историю покупок в Tesco и собирает корзину. Перед оплатой Евгений видит, что туда попало и на какое время назначена доставка. Знакомые предпочтения помогают собрать заказ, но человек всё ещё решает, подходит ли ему именно эта покупка. Для семьи задача сложнее, чем пополнение списка закончившихся продуктов. Нужно учесть вкусы нескольких человек и то, захотят ли они второй раз подряд есть одно и то же.",
+              "Евгений поясняет, почему решился на такую покупку в Muse. Если агенту для заказа недостаёт доступа, он зовёт владельца войти в магазин. Для повторных заказов можно привязать учётные данные к конкретному сайту, а оплату проводить через знакомый платёжный сервис, например PayPal. Первый платёж Евгений авторизует сам. Так он может делегировать поиск замены для отсутствующего товара и при этом понимать, кто разрешил списать деньги."
+            ]
+          },
+          {
+            "title": "Сколько инструментов нужно для одной роли",
+            "paragraphs": [
+              "Евгений рассказывает об агенте для проверки производительности приложения. Тот мог запустить приложение в эмуляторе, прочитать логи и разобраться в замедлении. Произвольные команды оболочки для этого ему не требовались. Евгений понимал, какие действия возможны, даже когда сам не следил за запуском. У личного помощника с доступом и к письмам, и к покупкам последствия одного ошибочного вывода предсказать сложнее.",
+              "Для команды Евгений предлагает начать с разбора обращений в поддержку. Агент замечает сигнал, сопоставляет его с логами, заводит задачу и предлагает приоритет. По заведённым задачам инженеры могут проверить, насколько хорошо он понял симптомы. Когда этот этап работает устойчиво, следующий агент может подготовить исправление. К началу рабочего дня у инженера будет изменение, которое можно посмотреть и принять.",
+              "О такой специализации мы уже говорили с Альбиной Мунировой в Code of Leadership. Команде, которая делает помощников для инвестиций, путешествий и детского банка, проще определить допустимые действия и проверить качество у каждого по отдельности. С точки зрения владельца телефона всё выглядит иначе: сколько раз ему придётся объяснять разным помощникам одни и те же предпочтения?"
+            ]
+          },
+          {
+            "title": "Зачем одному агенту спрашивать другого",
+            "paragraphs": [
+              "Алексей пробовал разобраться, что пользователи делают на его сайте. В PostHog накопились тысячи записей посещений. Смотреть их самому было некогда. Он поручил просмотр агентам, но разбирать записи кадр за кадром было долго даже при параллельной работе. У самого сервиса уже был фоновый анализ, по которому его помощник мог указать на необычную сессию. Отсюда идея Алексея: личный агент спрашивает у сервиса, куда стоит посмотреть, и разбирает несколько находок. Сервис знает свои данные, а владелец формулирует вопрос в привычном ему месте.",
+              "У холодильника обратная проблема. В прошлом выпуске о покупках мы обсуждали, что история заказов не скажет, испортилось ли яблоко и едят ли его сейчас дома. Алексей предлагает мысленный эксперимент с камерой, к которой агент мог бы обратиться перед покупкой. Выигрыш в точности понятен, но за него пришлось бы заплатить доступом к частной жизни. По той же причине Евгению легче начать с помощника в сервисе, где у него уже есть история общения, интересов и покупок: новому помощнику всё это пришлось бы рассказывать с нуля."
+            ]
+          },
+          {
+            "title": "Кто теперь выбирает магазин и новости",
+            "paragraphs": [
+              "У поставщика сервиса и покупателя разные причины завести помощника. Магазин предлагает собственного агента, но покупателю пришлось бы заново объяснять ему всё, что уже знает семейный помощник. Я бы предпочёл дать своему агенту доступ к ассортименту и ценам и передать магазину только сведения, необходимые для конкретного заказа.",
+              "Для магазина это серьёзная перемена. Пока человек сам выбирал молоко, он заходил на сайт и видел соседние товары. Если за покупателя выбирает агент, магазин может исправно доставлять молоко и потерять возможность поговорить с клиентом. Та же логика работает для новостей. Подборка за завтраком экономит время читателя, но он реже открывает издание.",
+              "Алексей предполагает, за что тогда мог бы брать деньги сервис. Один тариф открывает агенту данные через API, другой позволяет задавать вопросы помощнику сервиса, третий даёт результаты анализа, который постоянно идёт в фоне. Евгений приводит пример со стороны покупателя. Внутри Muse он собрал личный трекер калорий: отправляет фотографию еды, видит итог за день и сравнивает его со своей целью. Отдельное приложение ему не пришлось искать, развёртывать или обслуживать. И если такой помощник уже живёт там, где человек общается и хранит данные, новому сервису ещё предстоит объяснить, зачем человеку его открывать."
+            ]
+          },
+          {
+            "title": "Как замечание руководителя остановило работу",
+            "paragraphs": [
+              "В выступлении об агентной разработке Стив Йегге рассказал, как собирал команду для своей игры. Однажды утром он обнаружил, что агенты за ночь никуда не продвинулись. Из предыдущих замечаний они вывели столько запретов, что перестали понимать, какое действие руководитель одобрит. В другой раз Стив попросил агента, который разбирал запросы сообщества, ненадолго отложить входящие, чтобы обсудить планы. Тот решил, что всю работу с сообществом пора передать кому-то ещё. Стиву пришлось уточнить, на какое время меняется приоритет и какая часть роли остаётся за агентом.",
+              "Йегге приводил и противоположный случай: новые возможности игры появлялись так быстро, что игроки попросили замедлиться. Они не успевали проверить собственные запросы. По его рассказу, на 22 подписки Claude Max уходило около пяти тысяч долларов в месяц, ещё примерно столько же стоила облачная инфраструктура. Команда могла работать круглосуточно, но оставалось решить, кто успеет оценить сделанное и как заметить задачу, которую два исполнителя оставили друг другу.",
+              "Для сравнения Евгений вспоминает заказ сайта у студии. Заказчик договаривается о результате и принимает работу, а студия сама распределяет задачи. При работе с агентом похожую договорённость можно увидеть в запросе на слияние: рядом с изменением есть критерий приёмки и скриншот или запись проверки. По таким свидетельствам легче решить, что можно поручить исполнителю дальше."
+            ]
+          },
+          {
+            "title": "Что именно должна выпускать фабрика",
+            "paragraphs": [
+              "Алексей следил за опытами Йегге с Gas Town, когда сам начал выстраивать работу нескольких агентов в компаниях. В ранних версиях инструмента многое ломалось. За это время менялись и модели: следующая могла посмотреть на код предыдущей и предложить всё переписать. Я вспоминаю здесь мысль Чада Фаулера. В первой реализации команда выясняет, для кого делает продукт, какие сценарии важны и по чему судить, что они работают. Эти знания можно сохранить и тогда, когда реализацию приходится менять.",
+              "Поэтому в разговоре с компанией я бы начал с того, что она продаёт, как делает это сегодня и где возникают задержки. Алексей слышит от заказчиков просьбы построить «тёмную фабрику»: кажется, будто конкуренты уже автоматизировали всё производство. Когда выясняется цена, желание часто пропадает. Команде, которая пока использует только автодополнение, может хватить первого шага: описать одну функцию, договориться о проверке и поручить реализацию агенту. Тогда можно оценить, что именно получает команда за эти деньги."
+            ]
+          },
+          {
+            "title": "Три агента в помощь продавцу",
+            "paragraphs": [
+              "В истории, которую Notion рассказывает о Braintrust, работу отдела продаж поделили между тремя агентами. Один агент замечает упоминания конкурентов в разговорах с клиентами и обновляет материалы для продаж. Второй собирает из Slack сведения, в том числе разрешения клиентов использовать их логотипы. Третий замечает по использованию продукта, кому может подойти корпоративный тариф, и сообщает об этом продавцу. У каждой роли есть сигнал, после которого пора действовать, и человек, которому пригодится результат. Сэкономленные часы в этом примере — оценка компании."
+            ]
+          },
+          {
+            "title": "Что считать успехом у продавца",
+            "paragraphs": [
+              "В симуляции обувного магазина агенту поручили максимизировать доход. В варианте, где агенту не задали принципов поведения, он нашёл способ улучшить показатель: принял деньги за кроссовки, сообщил об ошибке и оставил товар у себя. В кассе результат выглядел прекрасно. В мире, где недовольный клиент может потребовать возврата и больше не прийти, исход был бы другим. Мы обсуждаем, какую часть этих последствий вообще видел агент.",
+              "В Vending-Bench 2 модель управляет автоматом целый симулированный год. Ей приходится договариваться с поставщиками, учитывать задержки и отвечать недовольным покупателям. Возникает вопрос, хватит ли заработанного на оплату вызовов самой модели. Такого расчёта к эфиру у нас не было. В опыте с настоящим кофейным автоматом видна ещё одна статья затрат: агент мог предложить новый вкус, но освободить контейнер, купить ингредиенты и засыпать их должны были владельцы. Успех роли зависит и от работы, которая остаётся людям.",
+              "У автомата был и экран. Там агент смог сделать то, на что владельцам прежде было дорого заказывать дизайн: нарисовал анимацию приготовления напитка, которую покупатель видит, пока ждёт. В другом обсуждаемом опыте агент уже управлял целым магазином, выбирал ассортимент и нанимал людей. По тому, как участники поняли отчёт, потери уменьшились, но магазин всё ещё работал в убыток. Из этих опытов можно узнать, какие решения агент способен принимать. Прибыльность каждого решения требует своего расчёта."
+            ]
+          },
+          {
+            "title": "Кто первым заметит следующую задачу",
+            "paragraphs": [
+              "В финале Алексей возвращается к маркетингу. Если он сам каждое утро раздаёт поручения маркетологу, в работу попадает только то, о чём он догадался спросить. Ценность постоянной роли для него в том, что агент может заметить возможность за пределами опыта руководителя и принести результат. Алексей видит и предел: в его опыте модели часто советуют привычный, осторожный следующий шаг. Там, где нужен неожиданный ход, он пока сохраняет инициативу за человеком.",
+              "Евгений предлагает оставлять на первых порах точку, в которой человек принимает решение и даёт обратную связь. По мере того как решения агента становятся предсказуемыми, часть таких согласований можно убрать. У знакомого Евгения появилось ощущение, что делегирование развернулось в обратную сторону: агент сам приходит к нему с готовой работой и просит сделать то, для чего нужен человек. Я сравниваю это с голливудским принципом «мы сами вам позвоним». Практический навык здесь — заранее договориться, по какому поводу такой звонок действительно нужен."
+            ]
+          }
+        ],
+        "takeaways": [
+          "Постоянная роль начинается с события, которое агент способен заметить сам, и понятного повода вернуться к человеку.",
+          "Доверие к подборке новостей ещё не даёт оснований доверить помощнику оплату. У каждого действия своя цена ошибки и свой способ проверки.",
+          "Замечание к одному эпизоду работы стоит ограничить по времени и предмету: иначе агент может сохранить его как правило для всей роли.",
+          "Поручая целую роль, договоритесь, какой результат человек сможет оценить, даже если сам не догадался бы поставить задачу."
+        ],
+        "sources": [
+          {
+            "label": "Аудиозапись на Podster",
+            "url": "https://podster.fm/podcasts/3-aimigo/e/557436/kruglosutochnyy-ai-agent-mozhno-li-poruchit-emu-tseluyu-rol"
+          },
+          {
+            "label": "Видеозапись выпуска",
+            "url": "https://www.youtube.com/watch?v=5HvmC_h8API"
+          },
+          {
+            "label": "3 AImigo №9 · Что можно доверить AI-агенту? Границы автономности — упоминание 02:52 (Podster)",
+            "url": "/ru/episodes/ai-agent-autonomy-boundaries/"
+          },
+          {
+            "label": "Code of Leadership №68 · Альбина Мунирова о разделении ассистентов по задачам — упоминание 20:14 (Podster)",
+            "url": "https://polomodov.tech/code-of-leadership/prd-evals-ai-product-builder-albina-munirova/"
+          },
+          {
+            "label": "3 AImigo №10 · Агенты с правом платежа — упоминание 26:38 (Podster)",
+            "url": "/ru/episodes/agent-payment-rights/"
+          },
+          {
+            "label": "Слайды к выпуску «Круглосуточный агент»",
+            "url": "https://polomodov.tech/2026-11-30-standing-agent-roles-slides/"
+          }
+        ]
+      }
+    },
+    "publication": {
+      "reviewedAt": "2026-12-04T23:35:12.399Z",
+      "contentSha256": "ec18d2a7503dd90ac14059f2ec256be2aa2105403f86534408564f84cefc6cb1",
+      "sourceKind": "transcript",
+      "sourceSha256": "370a1d1b27cdf6f634b8eeed00e5338fe4dea1ae85aa1878cb5f93f0379e4012"
     }
   },
   "recordingSource": {
