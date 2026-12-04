@@ -103,8 +103,9 @@ function EpisodeMeta({ episode, lang }: { episode: Episode; lang: Lang }) {
   </p>;
 }
 
-function EpisodeCard({ episode, lang, heading: Title = 'h3' }: { episode: Episode; lang: Lang; heading?: 'h2' | 'h3' }) {
+function EpisodeCard({ episode, lang, heading: Title = 'h3', showCover }: { episode: Episode; lang: Lang; heading?: 'h2' | 'h3'; showCover?: boolean }) {
   return <article className="panel episode-card">
+    {showCover && episode.covers && <img className="episode-cover" src={asset(episode.covers[lang])} alt="" width={1280} height={720} loading="lazy" />}
     <EpisodeMeta episode={episode} lang={lang} />
     <Title><a href={pathFor(lang, episodeRoute(episode))}>{episode.title[lang]}</a></Title>
     <p>{episode.intro[lang][0]}</p>
@@ -136,7 +137,7 @@ function Home({ lang }: { lang: Lang }) {
     </section>
     <section className="section">
       <div className="section-heading"><h2>{t.latest}</h2><a className="text-link" href={pathFor(lang, 'episodes')}>{t.archive} →</a></div>
-      <div className="card-grid">{episodes.slice(0, 3).map((episode) => <EpisodeCard key={episode.id} episode={episode} lang={lang} />)}</div>
+      <div className="card-grid">{episodes.slice(0, 3).map((episode) => <EpisodeCard key={episode.id} episode={episode} lang={lang} showCover />)}</div>
     </section>
     {nextPrep && <section className="section panel feature">
       <PrepCover prep={nextPrep} lang={lang} lazy />
