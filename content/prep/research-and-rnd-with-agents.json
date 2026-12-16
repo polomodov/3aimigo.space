@@ -1,0 +1,158 @@
+{
+  "slug": "research-and-rnd-with-agents",
+  "topic": "t18",
+  "en": {
+    "title": "S1E18 · Research and R&D with agents. What speeds up and what doesn’t?",
+    "description": "If ten agents test ten hypotheses overnight, can the team make a decision the next morning? We’ll look at a compiler experiment, try out a VR example and design a two-week trial.",
+    "intro": "Think of the last research question that took you more than a week to answer. Which parts would you hand to ten agents tomorrow, and which would you keep for yourself? Here’s our plan for a 45-minute discussion.",
+    "questions": [
+      "Which decision did you have to postpone in your last project, and what were you missing at the time?",
+      "What check could you build in a day so agents could rule out weak options on their own?",
+      "What outcome of a two-week trial would persuade you to use fewer agents?"
+    ],
+    "sections": [
+      {
+        "title": "0–5 min · What took a week?",
+        "paragraphs": [
+          "We’ll each bring a research question that took us more than a week to answer. We’ll retrace one of those weeks. When was the team waiting for an experiment to finish, and when was it waiting for someone to choose the next step?"
+        ]
+      },
+      {
+        "title": "5–11 min · Counting experiments and decisions",
+        "paragraphs": [
+          "Suppose a lab doubles the number of experiments it runs. How many results could a colleague reproduce? Did the team reach a decision any sooner? We’ll choose the figures we’d take to a budget review."
+        ]
+      },
+      {
+        "title": "11–18 min · When 16 agents find the same bug",
+        "paragraphs": [
+          "In Nicholas Carlini’s compiler project at Anthropic, agents kept trying to fix the same bug when building the Linux kernel. We’ll look at how compiling different sets of files with GCC helped them isolate separate problems. What could serve as a reference in our own work?"
+        ]
+      },
+      {
+        "title": "18–27 min · A five-minute test and a VR headset",
+        "paragraphs": [
+          "In Andrej Karpathy’s autoresearch, an agent changes the training code, trains a model for five minutes and checks a score. Then we’ll try the same approach on a VR prototype. Which measurements can we automate, and when does someone have to put on the headset?"
+        ]
+      },
+      {
+        "title": "27–34 min · Who checks the results?",
+        "paragraphs": [
+          "Ten reports are ready by morning. Two describe the same experiment, and the best score disappears on a second run. We’ll ask how to catch duplicates early and how much time to set aside for independent checks."
+        ]
+      },
+      {
+        "title": "34–40 min · A two-week trial",
+        "paragraphs": [
+          "We’ll pick one real question, agree on a baseline, set a budget and decide when to stop. A second person will try to reproduce the strongest result on data the agents haven’t seen. Even if the idea fails, what will the team have learnt about the time and cost of reaching a decision?"
+        ]
+      },
+      {
+        "title": "40–45 min · Learning to question an answer",
+        "paragraphs": [
+          "We’ll compare how we use agents in our own research. What would we ask a junior researcher to do independently before accepting an agent’s conclusion? Could they trace a number back to the experiment and explain what would change their mind?"
+        ]
+      }
+    ]
+  },
+  "ru": {
+    "title": "S1E18 · Исследования и R&D с агентами. Что ускоряется, а что нет?",
+    "description": "Если десять агентов за ночь проверят десять гипотез, сможет ли команда уже утром принять решение? В плане выпуска — эксперимент с компилятором, примерка VR-шлема и способ оценить работу агентов за две недели.",
+    "intro": "Вспомните последнее исследование, которое заняло у вас больше недели. Какую часть работы вы бы завтра поручили десяти агентам, а какую оставили бы себе? Вот как мы планируем обсудить это за 45 минут.",
+    "questions": [
+      "Какое решение в вашем последнем исследовании пришлось отложить и чего не хватало, чтобы его принять?",
+      "Какую проверку вы могли бы подготовить за день, чтобы агенты сами отсеивали неудачные варианты?",
+      "Какой результат двухнедельного эксперимента убедил бы вас сократить число агентов?"
+    ],
+    "sections": [
+      {
+        "title": "0–5 мин · На что ушла неделя?",
+        "paragraphs": [
+          "Каждый из нас вспомнит исследовательский вопрос, на который ушло больше недели. Восстановим одну такую неделю по дням. Когда команда ждала, пока закончится эксперимент, а когда ждала решения, что делать дальше?"
+        ]
+      },
+      {
+        "title": "5–11 мин · Как измерить прогресс",
+        "paragraphs": [
+          "Допустим, лаборатория стала проводить вдвое больше экспериментов. Сколько результатов удалось повторить коллегам? Стала ли команда раньше принимать решения? Выберем показатели, которые стоит показать финансовому директору."
+        ]
+      },
+      {
+        "title": "11–18 мин · Как 16 агентов нашли одну и ту же ошибку",
+        "paragraphs": [
+          "В эксперименте Николаса Карлини из Anthropic агенты писали компилятор языка C. При сборке ядра Linux они раз за разом брались за одну и ту же ошибку. Разберём, как Карлини поручил компилятору GCC собирать часть файлов и почему после этого агенты смогли искать разные ошибки. Что в наших задачах могло бы послужить таким эталоном?"
+        ]
+      },
+      {
+        "title": "18–27 мин · Что покажет тест и зачем надевать VR-шлем",
+        "paragraphs": [
+          "В проекте autoresearch Андрея Карпаты агент меняет код, пять минут обучает модель и сравнивает результат с предыдущим. Попробуем так же проверить прототип для виртуальной реальности. Что удастся измерить автоматически, а когда человеку придётся надеть шлем?"
+        ]
+      },
+      {
+        "title": "27–34 мин · Кто проверит результаты?",
+        "paragraphs": [
+          "Представим, что к утру готовы десять отчётов. Два описывают один и тот же эксперимент, а лучший результат при повторном запуске исчезает. Как раньше заметить дубли и сколько времени заложить на независимую проверку?"
+        ]
+      },
+      {
+        "title": "34–40 мин · Эксперимент на две недели",
+        "paragraphs": [
+          "Возьмём один рабочий вопрос, выберем, с чем сравнивать результат, согласуем бюджет и решим, когда остановиться. Попросим коллегу повторить лучший результат на данных, которых агенты ещё не видели. Что мы узнаем о сроках и цене решения, даже если гипотеза не подтвердится?"
+        ]
+      },
+      {
+        "title": "40–45 мин · Как научиться проверять выводы",
+        "paragraphs": [
+          "Сравним, как мы сами работаем с агентами. Что начинающему исследователю стоит сделать самостоятельно, прежде чем принять вывод агента? Сможет ли он найти в журнале эксперимента исходное число и объяснить, какой результат заставил бы его передумать?"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Alexander Polomodov’s longread for S1E18 · 17 December 2026",
+        "ru": "Лонгрид Александра Поломодова к S1E18 · 17 декабря 2026 года"
+      },
+      "url": {
+        "en": "https://polomodov.tech/en/2026-12-17-research-and-rnd-with-agents/",
+        "ru": "https://polomodov.tech/2026-12-17-research-and-rnd-with-agents/"
+      }
+    },
+    {
+      "label": {
+        "en": "Nicholas Carlini on building a C compiler with 16 agents",
+        "ru": "Николас Карлини о работе 16 агентов над компилятором языка C"
+      },
+      "url": {
+        "en": "https://www.anthropic.com/research/building-c-compiler",
+        "ru": "https://www.anthropic.com/research/building-c-compiler"
+      }
+    },
+    {
+      "label": {
+        "en": "Andrej Karpathy’s autoresearch experiments",
+        "ru": "Эксперименты Андрея Карпаты в autoresearch"
+      },
+      "url": {
+        "en": "https://github.com/karpathy/autoresearch",
+        "ru": "https://github.com/karpathy/autoresearch"
+      }
+    },
+    {
+      "label": {
+        "en": "S1E13 · Infrastructure for agent-driven development",
+        "ru": "S1E13 · Инфраструктура агентной разработки"
+      },
+      "url": {
+        "en": "/episodes/agent-development-infrastructure/summary/",
+        "ru": "/ru/episodes/agent-development-infrastructure/summary/"
+      }
+    }
+  ],
+  "covers": {
+    "en": "/covers/research-and-rnd-with-agents-en.webp",
+    "ru": "/covers/research-and-rnd-with-agents-ru.webp"
+  }
+}

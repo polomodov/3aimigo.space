@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "topic": "t18",
+  "baseEpisodeHash": null,
+  "basePrepHash": "c7806864e80f382d90b5cd75b528a9efd193e206e17d7aae016abbd70816382b",
+  "episode": {
+    "id": "3-aimigo-s1e18-research-and-rnd-with-agents",
+    "slug": "research-and-rnd-with-agents",
+    "season": 1,
+    "number": 18,
+    "date": "",
+    "duration": "",
+    "durationIso": "",
+    "title": {
+      "ru": "Исследования и R&D с агентами. Что ускоряется, а что нет?",
+      "en": "Research and R&D with agents. What speeds up and what doesn’t?"
+    },
+    "intro": {
+      "en": [],
+      "ru": []
+    },
+    "topics": {
+      "en": [],
+      "ru": []
+    },
+    "media": []
+  },
+  "recordingSource": {
+    "kind": "transcript",
+    "path": ".private/transcripts/research-and-rnd-with-agents.txt"
+  }
+}

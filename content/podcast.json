@@ -61,6 +61,296 @@
   },
   "episodes": [
     {
+      "id": "3-aimigo-s1e17-company-agent-platform",
+      "slug": "company-agent-platform",
+      "season": 1,
+      "number": 17,
+      "date": "2026-12-12",
+      "duration": "1:30:24",
+      "durationIso": "PT1H30M24S",
+      "title": {
+        "ru": "Агентская платформа компании. Что стоит делать общим?",
+        "en": "A company-wide agent platform. What should teams share?"
+      },
+      "intro": {
+        "en": [
+          "If everyone at work had an AI agent tomorrow, what would the company still need to build? Aleksey Litvinov looks back at the move to the cloud and asks when it pays to keep the option of switching providers.",
+          "Alexander Polomodov describes what can go wrong when a courier’s agent finds a restaurant’s definition of an order. Evgeny Sergeev gives a similar example from Flo Health, where two teams calculate revenue from different tables.",
+          "The hosts debate whether a shared platform needs a portal. Evgeny explains why his team reconsidered its simulation app and how product teams could keep their own interfaces while sharing a record of each run."
+        ],
+        "ru": [
+          "Если завтра у каждого сотрудника появится готовый AI-агент, что останется сделать компании? Алексей Литвинов вспоминает переезд в облака и объясняет, когда выгодно сохранить возможность сменить поставщика.",
+          "Александр Поломодов разбирает, что произойдёт, если агент курьера найдёт в общей памяти компании описание заказа для ресторана. Евгений Сергеев приводит похожий пример из Flo Health, где две команды считают выручку по разным таблицам.",
+          "Ведущие спорят, нужен ли платформе общий портал. Евгений рассказывает, чем оказалось неудобно приложение для симуляций и как сохранить общую историю запусков, если каждая команда сделает свой интерфейс."
+        ]
+      },
+      "topics": {
+        "en": [
+          "Agent platforms",
+          "Organisational memory",
+          "Agent skills",
+          "Model selection"
+        ],
+        "ru": [
+          "Агентская платформа",
+          "Память компании",
+          "Навыки агентов",
+          "Выбор модели"
+        ]
+      },
+      "media": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=N88SEqD6DNA"
+        },
+        {
+          "platform": "podster",
+          "url": "https://podster.fm/podcasts/3-aimigo/e/560073/agentskaya-platforma-kompanii-chto-stoit-delat-obschim"
+        },
+        {
+          "platform": "yandex-music",
+          "url": "https://music.yandex.ru/album/43547353/track/159709331"
+        },
+        {
+          "platform": "apple-podcasts",
+          "url": "https://podcasts.apple.com/us/podcast/3-aimigo/id6804242419?i=1000807132670"
+        }
+      ],
+      "covers": {
+        "en": "/covers/company-agent-platform-en.webp",
+        "ru": "/covers/company-agent-platform-ru.webp"
+      },
+      "participants": [
+        {
+          "name": {
+            "en": "Alexander Polomodov",
+            "ru": "Александр Поломодов"
+          },
+          "role": {
+            "en": "CTO & Technical Fellow · AI4SDLC",
+            "ru": "CTO & Technical Fellow · AI4SDLC"
+          },
+          "url": "https://polomodov.tech/"
+        },
+        {
+          "name": {
+            "en": "Evgeny Sergeev",
+            "ru": "Евгений Сергеев"
+          },
+          "role": {
+            "en": "Head of AI Platform · Flo Health",
+            "ru": "Руководитель AI-платформы · Flo Health"
+          },
+          "url": "https://www.linkedin.com/in/esergueev/"
+        },
+        {
+          "name": {
+            "en": "Aleksey Litvinov",
+            "ru": "Алексей Литвинов"
+          },
+          "role": {
+            "en": "Principal Engineer, author of the AI-Assisted Engineering book and program",
+            "ru": "Principal Engineer, автор книги и программы по AI-Assisted Engineering"
+          },
+          "url": "https://alekseilitvinau.com/"
+        }
+      ],
+      "originalPath": "/3-aimigo/company-agent-platform",
+      "longreadPath": "/2026-12-09-company-agent-platform",
+      "summary": {
+        "en": {
+          "title": "What to build when everyone already has an agent",
+          "description": "Why two analysts use different definitions of revenue, when a button will do the job and what Flo Health learned from building a shared simulation app.",
+          "lead": "We’ve learnt to ship changes faster. Who’s going to answer customers’ questions and handle exceptions if headcount stays flat? That’s what I hear from people who have little interest in how fast we write code. Evgeny Sergeev proposes a simple starting point. What if we bought everyone a ready-made agent and let people automate their own work?",
+          "sourceNote": "Alexander Polomodov’s summary of the conversation. The hosts describe their own experience. Aleksey Litvinov also sketches how a platform might evolve. Timestamps refer to the Podster audio.",
+          "sections": [
+            {
+              "title": "What comes with a subscription?",
+              "paragraphs": [
+                "Aleksey Litvinov remembers companies moving to the cloud. A business owner would get a generous discount at a conference, and engineers would later have to work around the provider’s limitations. A competitor already offered the database they needed, but by then the entire system depended on the first provider. With agents, Aleksey wants to keep the option of using a better model when someone else releases it.",
+                "I know companies that deliberately pick a single provider. They like its models and how its agent uses tools. They can start solving problems straight away and save the time it would take to integrate alternatives. I’ve seen the other extreme too. One team spent the first six months after MCP appeared insisting on building its own protocol. Every custom tool adds something else we have to teach both people and agents to use.",
+                "Suppose there’s no way to perform an operation through an API. We once discussed giving an agent a browser so it could click the same buttons as a member of staff. That might work for one procedure. Once several departments try it, we need to work out what each may send to a model and whether the agent can still do the job once we’ve masked restricted information."
+              ]
+            },
+            {
+              "title": "When shared memory serves up someone else’s answer",
+              "paragraphs": [
+                "Developers building accounting software and support tools share many of the same engineering practices. Business processes vary far more. Take a food order. The customer, the restaurant and the courier care about different parts of it. An assistant looking up the familiar word “order” in the company’s knowledge base might confidently apply the restaurant’s rules to the courier’s job.",
+                "Evgeny describes how analysts work at Flo Health. An agent runs on the employee’s computer and can read files from a team directory as it needs them. “Calculate revenue for this business line” can still produce different answers. Finance and product analysts use similar terms but draw figures from different tables. The agent needs to know who will use the calculation and what they need it for.",
+                "Instructions have a useful life too. When someone submits a skill to a shared repository, Evgeny’s team holds it back while a model checks it for vulnerabilities. Whenever a new model comes out, they revisit whether the skill still helps. If the model can already handle the task on its own, they can retire the instructions.",
+                "How do you spot colleagues correcting the agent at the same point over and over? Evgeny would like to find those patterns and fix the cause once for everyone. The trouble is that the logs can include the contents of work sessions alongside useful data on which skills people use. He draws the line at collecting everyone’s conversations centrally to get those statistics."
+              ]
+            },
+            {
+              "title": "Do we count employees, agents or customers?",
+              "paragraphs": [
+                "Aleksey looks at company size and how people use AI. His scale starts with chat, then moves through agents that wait for approval at every step, independent work, parallel sessions and teams of agents with one assigning work to the others. An analyst and an engineer in the same company might work at very different points on that scale.",
+                "If most people ask questions in chat, shared material and access controls are a useful first step. If every engineer has dozens of agents running, two agents might only discover that their work overlaps when both changes are waiting for review. Aleksey wants them to be able to find out who has taken on which task before they start. Even a small team can run into this problem.",
+                "Evgeny turns the question around. How many people use the agent inside the app? A small team can test an idea quickly with the most capable model. If millions of customers take to the chat feature, subscription revenue might fall short of the cost of answering them. Then it’s worth testing which requests a cheaper model can handle and how much it costs to process the same context again when switching models."
+              ]
+            },
+            {
+              "title": "A button to reschedule a delivery",
+              "paragraphs": [
+                "I separate the cost of changing a product from the cost of serving customers day to day. We can use an expensive model for a difficult part of development and release the result to everyone. If that same model takes part in every customer conversation, spending grows with demand.",
+                "Consider a delivery that a support rep used to reschedule over the phone. We could teach a chatbot to negotiate a new slot. At a company I worked for, we put a button next to the scheduled time. Customers picked a different slot themselves. Routine changes no longer required a conversation.",
+                "That’s why I’d explain in advance which part of the job should get cheaper and what we expect to spend on it. Once the bills arrive, it’s hard to reconstruct what all those model calls were meant to buy."
+              ]
+            },
+            {
+              "title": "Where a sandbox ends and a platform begins",
+              "paragraphs": [
+                "In Aleksey’s simplest setup, an engineer runs an agent in their development environment with the project’s instructions. Once several teams share models and tools, a common gateway starts to make sense. It can check whether a project may use a tool and attribute the cost to the work that prompted the call.",
+                "When work moves to the cloud, Aleksey suggests giving each run an ID. That lets the platform link a job to specific versions of code and tools, check quotas, queue the work and allocate an isolated environment. I ask how much of this existing sandboxes already cover. It turns out we’re talking about different layers. A sandbox gives the job somewhere to run. The company decides who can start it with that product’s data and where the result goes.",
+                "Aleksey hasn’t seen a complete implementation of his proposal that he can recommend. Individual components are available off the shelf. He’d start building in-house when a problem that showed up in one product recurs in another."
+              ]
+            },
+            {
+              "title": "What’s left of the platform without a portal?",
+              "paragraphs": [
+                "Evgeny questions the need for another place to go. Someone is already working with an agent. Why interrupt them to open a browser and find the right screen to run a check? Flo Health tried building a shared simulation app. Teams needed to run scenarios, inspect what the agent did and mark each attempt as a pass or a fail. The resulting interface was awkward to use.",
+                "The team reconsidered. With access to those operations through MCP and a software development kit, each product team could build its own screen. The platform could store run histories and reviewers’ decisions regardless of the interface. To me that changes the job of an internal product manager. They need to find out how teams use the capabilities on offer and where they get stuck. Aleksey would keep a simple interface for people who just want to ask how an assignment is going."
+              ]
+            },
+            {
+              "title": "What happens when there are two teams like this?",
+              "paragraphs": [
+                "Fetching a record from a CRM and asking a colleague to investigate a case are different tasks. In the first, Aleksey shows an agent calling a tool through MCP. In the second, another agent receives an assignment and decides how to carry it out. A2A is one example of a protocol for that handoff.",
+                "In the previous episode we discussed how Steve Yegge assigned roles to the agents working on his game. Aleksey asks us to imagine two Steves at the same company, each with a team of agents. Now they have to agree on resources and divide up the work or they’ll get in each other’s way.",
+                "A viewer points out that this still looks like the distant future for a large enterprise. I see these diagrams as a way to think ahead. Aleksey offers a useful test for deciding what to do today. Where exactly are you struggling now, and what change would tell you things had improved?"
+              ]
+            }
+          ],
+          "takeaways": [
+            "A shared knowledge base needs to say which team uses each metric. A familiar name alone won’t tell the agent which data source to use.",
+            "When the model changes, try the task without the usual instructions. It may be time to retire them.",
+            "A model can help build a feature once or take part in every customer request at a recurring cost. Sometimes a button is all the customer needs.",
+            "Teams can work with different screens and still record run histories and review decisions in the same way."
+          ],
+          "sources": [
+            {
+              "label": "Audio on Podster",
+              "url": "https://podster.fm/podcasts/3-aimigo/e/560073/agentskaya-platforma-kompanii-chto-stoit-delat-obschim"
+            },
+            {
+              "label": "Episode video",
+              "url": "https://www.youtube.com/watch?v=N88SEqD6DNA"
+            },
+            {
+              "label": "3 AImigo #8 · What AI-native means for a company — mentioned at 04:45 (Podster)",
+              "url": "/episodes/ai-native-what-it-means-for-a-company/"
+            },
+            {
+              "label": "3 AImigo #16 · How Steve Yegge assigned roles to agents — mentioned at 1:20:59 (Podster)",
+              "url": "/episodes/always-on-agent/"
+            },
+            {
+              "label": "Code of Leadership #25 · Group dynamics and authority — mentioned at 1:23:18 (Podster)",
+              "url": "https://polomodov.tech/en/code-of-leadership/group-dynamics-bart-model/"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Что строить самим, если у каждого уже есть агент",
+          "description": "Зачем двум аналитикам разные определения выручки, когда вместо агента достаточно кнопки и что осталось от общего приложения для симуляций в Flo Health.",
+          "lead": "Мы научились быстрее выпускать изменения. Кто теперь будет отвечать на вопросы покупателей и разбирать исключения, если штат остаётся прежним? С таким запросом ко мне приходят люди, которых скорость написания кода сама по себе мало волнует. Евгений Сергеев предлагает начать с простого решения. Что, если купить готового агента каждому сотруднику и дать людям самим автоматизировать свою работу?",
+          "sourceNote": "Конспект Александра Поломодова. Ведущие делятся опытом, а Алексей Литвинов предлагает схему развития платформы. Таймкоды приведены по аудиозаписи на Podster.",
+          "sections": [
+            {
+              "title": "Что мы покупаем вместе с подпиской",
+              "paragraphs": [
+                "Алексей Литвинов вспоминает, как компании переезжали в облака. На конференции владелец бизнеса получал щедрую скидку, а потом инженерам приходилось придумывать, как обойти ограничения выбранного облака. У конкурента уже есть нужная база данных, но к этому моменту вся система зависит от первого поставщика. С агентами Алексей хотел бы сохранить возможность воспользоваться новой моделью, когда она появится у кого-то ещё.",
+                "Я знаю компании, которые сознательно выбирают одного поставщика. Их устраивают модели и то, как агент работает с инструментами. Они сразу начинают решать свои задачи и экономят время на подключении альтернатив. Обратная крайность мне тоже знакома. Когда появился MCP, одна команда ещё полгода настаивала на собственном протоколе. А потом приходится отдельно учить и людей, и агентов работать с каждым таким внутренним инструментом.",
+                "Представим, что у сотрудника вообще нет программного доступа к нужной операции. У нас обсуждали, можно ли дать агенту браузер, чтобы он нажимал те же кнопки, что и человек. Так можно попробовать автоматизировать отдельную процедуру. Как только этим займутся сразу несколько отделов, придётся разобраться, какие сведения каждый вправе передать модели и хватит ли их для решения после того, как мы скроем закрытые данные."
+              ]
+            },
+            {
+              "title": "Как общая память подсказывает чужой ответ",
+              "paragraphs": [
+                "У разработчиков бухгалтерской программы и службы поддержки много общих приёмов работы с кодом. С самими бизнес-процессами сложнее. Я привожу пример заказа еды. Для покупателя, ресторана и курьера у заказа разный набор важных свойств. Если помощник найдёт в памяти компании уже знакомое слово «заказ», он может уверенно применить к работе курьера правила ресторана.",
+                "Евгений рассказывает, как с этим работают аналитики в Flo Health. Агент запускается на компьютере сотрудника. К нему можно подключить каталог с материалами команды и читать их по мере надобности. Вопрос «Посчитай выручку по направлению» всё ещё может привести к разным ответам. Финансисты и продуктовые аналитики используют похожие термины, а значения берут из разных таблиц. Чтобы выбрать источник, нужно знать, для кого и для чего готовят расчёт.",
+                "У инструкций тоже есть срок полезности. Когда сотрудник предлагает навык для общего хранилища, в команде Евгения выдерживают паузу, пока модель проверяет его на уязвимости. С выходом новых моделей возвращаются к вопросу, помогает ли им этот навык. Если модель уже справляется сама, инструкцию можно вывести из употребления.",
+                "Как заметить, что коллеги раз за разом поправляют агента в одном и том же месте? Евгению хотелось бы находить такие повторы и один раз исправлять причину для всех. Но вместе с полезными сведениями об использовании навыков в журнал попадает содержимое рабочих сессий. Собирать все разговоры сотрудников в одном месте ради такой статистики он считает неприемлемым."
+              ]
+            },
+            {
+              "title": "Считать сотрудников, агентов или клиентов",
+              "paragraphs": [
+                "Алексей предлагает смотреть на размер компании и на то, как люди в ней работают с ИИ. На его шкале за чатом идут агент, который ждёт подтверждения каждого шага, самостоятельная работа, несколько параллельных сессий и команды агентов, где один распределяет задания. У аналитика и инженера в одной компании привычки могут быть разными.",
+                "Если сотрудники в основном задают вопросы в чате, сначала им пригодятся общие материалы и разграничение доступа. Если каждый инженер запускает десятки агентов, о пересечении двух задач можно узнать слишком поздно, когда оба изменения уже ждут проверки. Алексею хотелось бы, чтобы исполнители могли заранее узнать, кто за какую часть работы взялся. Такая потребность возникает и у небольшой команды.",
+                "Евгений предлагает перевернуть схему. Сколько людей пользуются агентом, встроенным в само приложение? Маленькой команде удобно проверить идею на самой способной модели. Если чат станет популярен у миллионов клиентов, выручки от подписки может не хватить на все ответы. Тогда приходится проверять, какие запросы можно отдать более дешёвой модели и сколько стоит повторная обработка контекста при переключении."
+              ]
+            },
+            {
+              "title": "Кнопка для переноса доставки",
+              "paragraphs": [
+                "Я разделяю расходы на изменение продукта и на повседневное обслуживание клиентов. Можно поручить дорогой модели сложную часть разработки и выпустить результат для всех. А если та же модель участвует в каждом разговоре с клиентом, расходы растут вместе с числом обращений.",
+                "Например, раньше время доставки менял оператор. Можно научить чат-бота договариваться с покупателем. В компании, где я работал, рядом с назначенным временем появилась кнопка. Покупатель сам выбирал другой интервал. Для обычного переноса разговор вообще перестал быть нужен.",
+                "Вот почему я бы заранее объяснил бизнесу, какая работа станет дешевле и сколько мы рассчитываем на неё потратить. Когда счета уже пришли, трудно восстановить, ради какого результата мы оплатили все эти вызовы."
+              ]
+            },
+            {
+              "title": "Где заканчивается песочница и начинается платформа",
+              "paragraphs": [
+                "В простейшей схеме Алексея инженер запускает агента в своей среде разработки с правилами проекта. Когда несколько команд делят модели и инструменты, появляется смысл в общем входе. Для каждого проекта можно проверить права на вызов инструмента и отнести расходы к работе, ради которой его запустили.",
+                "При переносе работы в облако Алексей предлагает выдавать каждому запуску номер. По нему можно связать поручение с версиями кода и инструментов, проверить квоту, поставить работу в очередь и выделить исполнителю изолированную среду. Я спрашиваю, какую часть уже закрывают готовые песочницы. Оказывается, мы говорим о разных уровнях. Песочница даёт место для выполнения задачи. Кто может запустить её с данными этого продукта и куда пойдёт результат, решает компания.",
+                "Алексей не видел готовой реализации всей схемы, которую мог бы порекомендовать. Отдельные компоненты можно взять готовыми. Собственную разработку он предлагает начинать с затруднения, которое уже проявилось на одном продукте и повторяется на другом."
+              ]
+            },
+            {
+              "title": "Что останется от платформы, если убрать портал",
+              "paragraphs": [
+                "Евгений возражает против ещё одной точки входа. Человек уже работает со своим агентом. Зачем ему прерываться, открывать браузер и искать, где запустить проверку? В Flo Health попробовали сделать общее приложение для симуляций. Нужно было проигрывать сценарии, смотреть ход работы агента и отмечать, справился ли он. Получился интерфейс, которым было неудобно пользоваться.",
+                "Команда пересмотрела решение. Если дать доступ к операциям через MCP и набор средств разработки, каждый продукт сможет собрать удобный ему экран. Платформа сохранит историю запусков и отметки проверяющих при любом способе работы. Для меня это меняет задачу руководителя внутреннего продукта. Теперь ему нужно узнать, как команды используют предложенные возможности и где застревают. Алексей оставил бы простой интерфейс для тех, кто хочет спросить, что происходит с поручением."
+              ]
+            },
+            {
+              "title": "Что изменится, когда таких команд станет две",
+              "paragraphs": [
+                "Получить запись из CRM и поручить коллеге разобраться с обращением — разные действия. В первом случае Алексей показывает вызов инструмента через MCP. Во втором другой агент получает задание и сам решает, как его выполнить. A2A на схеме служит примером протокола для такой передачи.",
+                "В прошлом выпуске мы разбирали, как Стив Йегге распределял роли между агентами, которые работали над игрой. Алексей предлагает представить, что в одной компании работают два таких Стива, каждый со своей командой агентов. Теперь им нужно договориться о ресурсах и границах задач, иначе они начнут мешать друг другу.",
+                "Зритель замечает, что для большой компании это пока далёкое будущее. Я рассматриваю такие схемы как способ заранее обдумать следующий шаг. А у Алексея есть хорошая проверка для решения на сегодня. Что именно у вас сейчас не получается и по какому изменению вы заметите, что стало лучше?"
+              ]
+            }
+          ],
+          "takeaways": [
+            "В общей памяти рядом с определением показателя нужен контекст команды, которая его использует. Одинаковое название ещё не определяет источник данных.",
+            "Когда модель меняется, полезно проверить, что произойдёт без привычной инструкции. Возможно, её уже пора убрать.",
+            "Улучшение продукта оплачивают при разработке, а работу встроенного агента приходится оплачивать при каждом обращении. Иногда клиенту достаточно кнопки.",
+            "Команды могут пользоваться разными экранами и при этом одинаково сохранять историю работы и решения проверяющих."
+          ],
+          "sources": [
+            {
+              "label": "Аудиозапись на Podster",
+              "url": "https://podster.fm/podcasts/3-aimigo/e/560073/agentskaya-platforma-kompanii-chto-stoit-delat-obschim"
+            },
+            {
+              "label": "Видеозапись выпуска",
+              "url": "https://www.youtube.com/watch?v=N88SEqD6DNA"
+            },
+            {
+              "label": "3 AImigo №8 · Что значит AI-native для компании — упоминание 04:45 (Podster)",
+              "url": "/ru/episodes/ai-native-what-it-means-for-a-company/"
+            },
+            {
+              "label": "3 AImigo №16 · Как Стив Йегге распределял роли между агентами — упоминание 1:20:59 (Podster)",
+              "url": "/ru/episodes/always-on-agent/"
+            },
+            {
+              "label": "Code of Leadership №25 · Групповая динамика и полномочия — упоминание 1:23:18 (Podster)",
+              "url": "https://polomodov.tech/code-of-leadership/group-dynamics-bart-model/"
+            }
+          ]
+        }
+      },
+      "publication": {
+        "reviewedAt": "2026-12-16T09:09:14.801Z",
+        "contentSha256": "07eeead48860b43411fa6fd29b05338392018dd278480ce1a67108c0883481b9",
+        "sourceKind": "transcript",
+        "sourceSha256": "8b0225d9e4f5302ac77b11ffdc56235b2e87b0bcced1fc193ef98eb9c337f948"
+      }
+    },
+    {
       "id": "3-aimigo-s1e16-always-on-agent",
       "slug": "always-on-agent",
       "season": 1,
@@ -3474,7 +3764,7 @@
     }
   ],
   "map": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-16",
     "clusters": [
       {
         "id": "delivery",
@@ -4016,6 +4306,55 @@
         "episodeId": "3-aimigo-s1e11-ai-native-state"
       },
       {
+        "id": "e17",
+        "cluster": "ai-native",
+        "kind": "episode",
+        "label": {
+          "ru": [
+            "Агентская",
+            "платформа"
+          ],
+          "en": [
+            "Company-wide",
+            "agent platform"
+          ]
+        },
+        "title": {
+          "ru": "Агентская платформа компании. Что стоит делать общим?",
+          "en": "A company-wide agent platform. What should teams share?"
+        },
+        "summary": {
+          "ru": "Что останется сделать компании, если у каждого сотрудника уже есть готовый AI-агент?",
+          "en": "If every employee already has an AI agent, what does the company still need to build?"
+        },
+        "episodeId": "3-aimigo-s1e17-company-agent-platform"
+      },
+      {
+        "id": "t18",
+        "cluster": "ai-native",
+        "kind": "planned",
+        "status": "next",
+        "month": "2026-12",
+        "label": {
+          "ru": [
+            "R&D",
+            "с агентами"
+          ],
+          "en": [
+            "R&D",
+            "with agents"
+          ]
+        },
+        "title": {
+          "ru": "Исследования и R&D с агентами. Что ускоряется, а что нет?",
+          "en": "Research and R&D with agents. What speeds up and what doesn’t?"
+        },
+        "summary": {
+          "ru": "Десять агентов могут проверить десять гипотез за ночь. Что поможет команде уже утром решить, какую идею развивать дальше?",
+          "en": "Ten agents could test ten hypotheses overnight. What would help the team decide the next morning which idea to pursue?"
+        }
+      },
+      {
         "id": "e3",
         "cluster": "digests",
         "kind": "episode",
@@ -4255,6 +4594,31 @@
         "from": "e9",
         "to": "always-on-agent",
         "kind": "continues"
+      },
+      {
+        "from": "always-on-agent",
+        "to": "e17",
+        "kind": "continues"
+      },
+      {
+        "from": "e8",
+        "to": "e17",
+        "kind": "continues"
+      },
+      {
+        "from": "t1",
+        "to": "t18",
+        "kind": "continues"
+      },
+      {
+        "from": "e17",
+        "to": "t13",
+        "kind": "related"
+      },
+      {
+        "from": "e17",
+        "to": "t9",
+        "kind": "related"
       }
     ]
   }
